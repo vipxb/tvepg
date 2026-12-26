@@ -1,8 +1,9 @@
+
 name: EPG
 
 on:
   schedule:
-    - cron: '40 */2 * * *'
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 
 jobs:
@@ -13,55 +14,382 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Install jq (for parsing JSON)
-        run: sudo apt-get install -y jq
-
-      - name: Download files from files.json
-        env:
-          PROXY_URL: ${{ secrets.PROXY_URL }}
+      - name: Install dependencies
         run: |
           sudo sed -i 's|http://.*.ubuntu.com|http://archive.ubuntu.com|g' /etc/apt/sources.list
           sudo apt-get update
-          sudo apt-get install -y libxml2-utils
+          sudo apt-get install -y jq libxml2-utils file
+
+      - name: Download files from files.json
+        env:
+          DOWNLOAD_PROXY: ${{ secrets.DOWNLOAD_PROXY }}
+        run: |
           mkdir -p epg
-          cat files.json | jq -r 'to_entries[] | "\(.key) \(.value)"' | while read -r filename url; do
-            echo "Downloading $filename from $url"
-            xml_file="epg/$filename"
-            xml_file_tmp="$xml_file.tmp"
-            if [[ "$url" == "https://assets.livednow.com/epg.xml" ]]; then
-              curl --retry 5 -x "$PROXY_URL" -o "$xml_file_tmp" "$url" || true
-            else
-              curl --retry 5 -o "$xml_file_tmp" "$url" || true
-            fi
-            if grep -iq "404 Not Found" "$xml_file_tmp"; then
-              echo "文件包含404错误"
-            elif [ ! -f "$xml_file" ] || ! cmp -s "$xml_file_tmp" "$xml_file"; then
-              if xmllint --noout "$xml_file_tmp"; then
-                mv "$xml_file_tmp" "$xml_file"
-                gzip -kf "$xml_file"
-              else
-                echo "无效的 XML 文件：$filename，已跳过"
+          LAST_UPDATE_FILE="epg/last_update.json"
+          [ -f "$LAST_UPDATE_FILE" ] || echo '{}' > "$LAST_UPDATE_FILE"
+          FAILED_FILES=""
+
+          while read -r filename url; do
+            source_url="$url"
+            request_url="$url"
+
+            if [[ "$url" == proxy:* ]]; then
+              source_url="${url#proxy:}"
+
+              if [ -z "$DOWNLOAD_PROXY" ]; then
+                echo "下载失败：$filename（未配置代理）"
+                FAILED_FILES="$FAILED_FILES\n$filename（未配置代理 secrets）"
+                continue
               fi
+
+              encoded_source_url=$(printf '%s' "$source_url" | jq -sRr @uri)
+              request_url="${DOWNLOAD_PROXY}${encoded_source_url}"
+              echo "Downloading $filename from $source_url (via proxy)"
+            else
+              echo "Downloading $filename from $source_url"
             fi
-            rm -f "$xml_file_tmp"
+
+            xml_file="epg/$filename"
+            xml_tmp="$xml_file.tmp"
+            raw_tmp="$xml_file.raw"
+            HTTP_CODE=0
+
+            rm -f "$xml_tmp" "$raw_tmp"
+
+            HTTP_CODE=$(curl -k -L --retry 5 \
+              --retry-all-errors \
+              -sS -w "%{http_code}" -o "$raw_tmp" "$request_url" || echo 0)
+
+            # HTTP 状态码判断（带24小时容错）
+            if [ "$HTTP_CODE" != "200" ]; then
+              LAST_COMMIT_TS=$(git log -1 --format=%ct -- "$xml_file" 2>/dev/null || echo 0)
+              NOW_TS=$(date +%s)
+
+              if [ "$LAST_COMMIT_TS" -gt 0 ]; then
+                HOURS=$(( (NOW_TS - LAST_COMMIT_TS) / 3600 ))
+              else
+                HOURS=9999
+              fi
+
+              if [ "$HOURS" -le 24 ]; then
+                echo "下载失败（忽略）：$filename（HTTP $HTTP_CODE，${HOURS}小时内更新过）"
+                rm -f "$raw_tmp"
+                continue
+              fi
+
+              echo "下载失败：$filename（HTTP $HTTP_CODE，已${HOURS}小时未更新）"
+              FAILED_FILES="$FAILED_FILES\n$filename（HTTP $HTTP_CODE，已${HOURS}小时未更新）"
+              rm -f "$raw_tmp"
+              continue
+            fi
+
+            # 检查下载文件
+            if [ ! -s "$raw_tmp" ]; then
+              echo "下载失败：$filename（下载文件为空）"
+              FAILED_FILES="$FAILED_FILES\n$filename（下载文件为空）"
+              rm -f "$raw_tmp"
+              continue
+            fi
+
+            # 自动识别并解压
+            mime_type=$(file -b --mime-type "$raw_tmp")
+
+            if [[ "$mime_type" == "application/gzip" || "$mime_type" == "application/x-gzip" ]]; then
+              echo "检测到 GZIP 格式，正在解压..."
+
+              if ! gunzip -c "$raw_tmp" > "$xml_tmp"; then
+                echo "下载失败：$filename（GZIP 解压失败，文件可能已损坏）"
+                FAILED_FILES="$FAILED_FILES\n$filename（GZIP 解压失败）"
+                rm -f "$raw_tmp" "$xml_tmp"
+                continue
+              fi
+            else
+              echo "检测为普通文本，直接处理..."
+              mv "$raw_tmp" "$xml_tmp"
+            fi
+
+            rm -f "$raw_tmp"
+
+            # 空文件检查
+            if [ ! -s "$xml_tmp" ]; then
+              echo "XML 无效：$filename（文件为空）"
+              FAILED_FILES="$FAILED_FILES\n$filename（文件为空）"
+              rm -f "$xml_tmp"
+              continue
+            fi
+
+            # epg.pw 时区修正
+            if [[ "$source_url" == *"epg.pw"* ]]; then
+              sed -i 's/+0000/+0800/g' "$xml_tmp"
+            fi
+
+            cleaned_tmp="$xml_tmp.cleaned"
+            if ! python3 - "$xml_tmp" "$cleaned_tmp" <<'PY'
+          import codecs
+          import re
+          import sys
+
+          source, target = sys.argv[1:]
+          with open(source, "rb") as f:
+              header = f.read(4096)
+
+          if header.startswith((codecs.BOM_UTF32_LE, codecs.BOM_UTF32_BE)):
+              encoding = "utf-32"
+          elif header.startswith((codecs.BOM_UTF16_LE, codecs.BOM_UTF16_BE)):
+              encoding = "utf-16"
+          elif header.startswith(codecs.BOM_UTF8):
+              encoding = "utf-8-sig"
+          elif header[:4] == b"\x00\x00\x00<":
+              encoding = "utf-32-be"
+          elif header[:4] == b"<\x00\x00\x00":
+              encoding = "utf-32-le"
+          elif header[:2] == b"\x00<":
+              encoding = "utf-16-be"
+          elif header[:2] == b"<\x00":
+              encoding = "utf-16-le"
+          else:
+              declaration = re.match(rb'<\?xml\s+[^?]*encoding\s*=\s*["\']([^"\']+)["\']', header)
+              encoding = declaration.group(1).decode("ascii") if declaration else "utf-8"
+
+          forbidden = dict.fromkeys((*range(9), 11, 12, *range(14, 32)), " ")
+          with open(source, encoding=encoding, newline="") as src, open(target, "w", encoding=encoding, newline="") as dst:
+              while chunk := src.read(65536):
+                  dst.write(chunk.translate(forbidden))
+          PY
+            then
+              echo "XML 处理失败：$filename（控制字符替换失败）"
+              FAILED_FILES="$FAILED_FILES\n$filename（控制字符替换失败）"
+              rm -f "$xml_tmp" "$cleaned_tmp"
+              continue
+            fi
+            if ! cmp -s "$xml_tmp" "$cleaned_tmp"; then
+              echo "已替换 $filename 中 XML 1.0 禁止的控制字符"
+            fi
+            mv "$cleaned_tmp" "$xml_tmp"
+
+            # 检查是否为 HTML 错误页面
+            if head -c 4096 "$xml_tmp" | grep -Eiq '<!DOCTYPE[[:space:]]+html|<html([[:space:]>])'; then
+              echo "XML 无效：$filename（服务器返回 HTML 页面）"
+              FAILED_FILES="$FAILED_FILES\n$filename（服务器返回 HTML 页面，可能存在访问限制）"
+              rm -f "$xml_tmp"
+              continue
+            fi
+
+            # XML 格式检查
+            if XML_ERROR=$(xmllint --noout --nonet "$xml_tmp" 2>&1); then
+                echo "XML 格式检查通过：$filename"
+            else
+                XML_STATUS=$?
+            
+                ERROR_MSG=$(printf '%s\n' "$XML_ERROR" | head -n 2 | tr '\n' ' ')
+                [ -n "$ERROR_MSG" ] || ERROR_MSG="XML 格式解析失败"
+                ERROR_MSG=${ERROR_MSG:0:250}
+            
+                echo "XML 无效：$filename（错误代码 $XML_STATUS：$ERROR_MSG）"
+                FAILED_FILES="$FAILED_FILES\n$filename（XML 解析失败：$ERROR_MSG）"
+                rm -f "$xml_tmp"
+                continue
+            fi
+
+            # 检查 XML 根节点
+            ROOT_NAME=$(xmllint --xpath 'local-name(/*)' "$xml_tmp" 2>/dev/null)
+
+            if [ "$ROOT_NAME" != "tv" ]; then
+              echo "XML 无效：$filename（根节点应为 tv，实际为 ${ROOT_NAME:-空}）"
+              FAILED_FILES="$FAILED_FILES\n$filename（根节点异常：${ROOT_NAME:-空}）"
+              rm -f "$xml_tmp"
+              continue
+            fi
+
+            # 检查 EPG 数据结构
+            DATA_COUNT=$(xmllint --xpath \
+              'count(/*[local-name()="tv"]/*[local-name()="channel" or local-name()="programme"])' \
+              "$xml_tmp" 2>/dev/null)
+
+            if ! awk -v n="$DATA_COUNT" 'BEGIN { exit !(n > 0) }'; then
+              echo "XML 无效：$filename（没有频道或节目数据）"
+              FAILED_FILES="$FAILED_FILES\n$filename（没有频道或节目数据）"
+              rm -f "$xml_tmp"
+              continue
+            fi
+
+            echo "XML 校验通过：$filename（频道及节目数据节点：$DATA_COUNT）"
+
+            # 内容变化才覆盖
+            if [ ! -f "$xml_file" ] || ! cmp -s "$xml_tmp" "$xml_file"; then
+              mv "$xml_tmp" "$xml_file"
+              gzip -kf "$xml_file"
+
+              # 记录最后一次提交时间
+              LAST_COMMIT_TS=$(git log -1 --format=%ct -- "$xml_file" 2>/dev/null || echo 0)
+
+              if [ "$LAST_COMMIT_TS" -gt 0 ]; then
+                last_commit_date=$(TZ='Asia/Shanghai' date -d "@$LAST_COMMIT_TS" '+%Y-%m-%d %H:%M:%S')
+              else
+                last_commit_date=$(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M:%S')
+              fi
+
+              update_tmp=$(mktemp)
+
+              if jq --arg fn "$filename" --arg ts "$last_commit_date" \
+                '.[$fn] = $ts' "$LAST_UPDATE_FILE" > "$update_tmp"; then
+                mv "$update_tmp" "$LAST_UPDATE_FILE"
+              else
+                rm -f "$update_tmp"
+                echo "更新时间记录写入失败：$filename"
+              fi
+            else
+              echo "文件内容没有变化：$filename"
+              rm -f "$xml_tmp"
+            fi
+
+          done < <(jq -r 'to_entries[] | "\(.key) \(.value)"' files.json)
+
+          # 导出失败文件列表
+          if [ -n "$FAILED_FILES" ]; then
+            echo "HAS_FAILED=true" >> "$GITHUB_ENV"
+            {
+              echo "FAILED_FILES<<EOF"
+              printf '%b\n' "$FAILED_FILES"
+              echo "EOF"
+            } >> "$GITHUB_ENV"
+          else
+            echo "HAS_FAILED=false" >> "$GITHUB_ENV"
+          fi
+
+          # 导出文件路径
+          while read -r filename; do
+            echo "FILENAME_$filename=epg/$filename" >> "$GITHUB_ENV"
+            echo "FILENAME_${filename%.xml}.gz=epg/${filename%.xml}.gz" >> "$GITHUB_ENV"
+          done < <(jq -r 'keys[]' files.json)
+
+      - name: Check EPG files update time
+        run: |
+          THRESHOLD_DAYS=3
+          NOW=$(date +%s)
+          LAST_UPDATE_FILE="epg/last_update.json"
+          EXPIRED_FILES=""
+
+          for f in epg/*.xml; do
+            [ -f "$f" ] || continue
+
+            LAST_UPDATE_STR=$(jq -r --arg fn "$(basename "$f")" '.[$fn] // ""' "$LAST_UPDATE_FILE" 2>/dev/null)
+
+            if [ -z "$LAST_UPDATE_STR" ]; then
+              LAST_COMMIT_TS=$(git log -1 --format=%ct -- "$f" 2>/dev/null || echo 0)
+
+              if [ "$LAST_COMMIT_TS" -gt 0 ]; then
+                LAST_UPDATE_TS="$LAST_COMMIT_TS"
+              else
+                EXPIRED_FILES="$EXPIRED_FILES\n$(basename "$f")（无更新时间记录）"
+                continue
+              fi
+            else
+              LAST_UPDATE_TS=$(TZ='Asia/Shanghai' date -d "$LAST_UPDATE_STR" +%s 2>/dev/null || echo 0)
+            fi
+
+            if [ "$LAST_UPDATE_TS" -eq 0 ]; then
+              EXPIRED_FILES="$EXPIRED_FILES\n$(basename "$f")（无法解析更新时间）"
+              continue
+            fi
+
+            DAYS=$(( (NOW - LAST_UPDATE_TS) / 86400 ))
+
+            if [ "$DAYS" -ge "$THRESHOLD_DAYS" ]; then
+              EXPIRED_FILES="$EXPIRED_FILES\n$(basename "$f")（${DAYS}天未更新）"
+            fi
           done
-          cat files.json | jq -r 'keys[]' | while read -r filename; do
-            echo "FILENAME_$filename=epg/$filename" >> $GITHUB_ENV
-            echo "FILENAME_${filename%.xml}.gz=epg/${filename%.xml}.gz" >> $GITHUB_ENV
-          done
+
+          if [ -n "$EXPIRED_FILES" ]; then
+            echo "HAS_EXPIRED=true" >> "$GITHUB_ENV"
+            {
+              echo "EXPIRED_FILES<<EOF"
+              printf '%b\n' "$EXPIRED_FILES"
+              echo "EOF"
+            } >> "$GITHUB_ENV"
+          else
+            echo "HAS_EXPIRED=false" >> "$GITHUB_ENV"
+          fi
+
+      - name: Send WeCom notification
+        if: env.HAS_FAILED == 'true' || env.HAS_EXPIRED == 'true'
+        env:
+          WECOM_CID: ${{ secrets.WECOM_CID }}
+          WECOM_SECRET: ${{ secrets.WECOM_SECRET }}
+          WECOM_TOUID: ${{ secrets.WECOM_TOUID }}
+          WECOM_AGENT_ID: ${{ secrets.WECOM_AGENT_ID }}
+        run: |
+          export TZ='Asia/Shanghai'
+          TODAY=$(date '+%Y-%m-%d')
+          LOCK_FILE=".notify_lock"
+
+          if [ -f "$LOCK_FILE" ] && grep -q "$TODAY" "$LOCK_FILE"; then
+            echo "今天已提醒过，跳过通知"
+            exit 0
+          fi
+
+          TOKEN=$(curl -fsS --get \
+            --data-urlencode "corpid=$WECOM_CID" \
+            --data-urlencode "corpsecret=$WECOM_SECRET" \
+            "https://qyapi.weixin.qq.com/cgi-bin/gettoken" |
+            jq -r '.access_token // empty')
+
+          if [ -z "$TOKEN" ]; then
+            echo "获取企业微信 Token 失败"
+            exit 1
+          fi
+
+          MSG="⚠️ EPG 异常提醒"
+
+          if [ "${HAS_FAILED}" = "true" ]; then
+            MSG="$MSG\n\n下载 / XML 异常文件：\n${FAILED_FILES}"
+          fi
+
+          if [ "${HAS_EXPIRED}" = "true" ]; then
+            MSG="$MSG\n\n超过 3 天未更新文件：\n${EXPIRED_FILES}"
+          fi
+
+          MSG="$MSG\n\n检查时间：$(date '+%Y-%m-%d %H:%M:%S')"
+
+          RESPONSE=$(curl -fsS -X POST \
+            "https://qyapi.weixin.qq.com/cgi-bin/message/send?access_token=$TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "$(jq -n \
+              --arg touser "$WECOM_TOUID" \
+              --arg agentid "$WECOM_AGENT_ID" \
+              --arg content "$(printf '%b' "$MSG")" \
+              '{
+                touser: $touser,
+                msgtype: "text",
+                agentid: $agentid,
+                text: {content: $content},
+                safe: 0
+              }')")
+
+          echo "$RESPONSE" | jq .
+
+          if [ "$(echo "$RESPONSE" | jq -r '.errcode // -1')" != "0" ]; then
+            echo "企业微信消息发送失败"
+            exit 1
+          fi
+
+          echo "$TODAY" > "$LOCK_FILE"
 
       - name: Commit and push changes
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add epg/*
+
+          git add epg/* .notify_lock
+
           if ! git diff --cached --quiet; then
             now_time=$(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M:%S')
             git commit -m "更新时间：$now_time"
-            git push origin main || echo "推送到GitHub失败"
+            git push origin main || echo "推送到 GitHub 失败"
           else
             echo "没有文件可提交"
           fi
+
       - name: Repository Dispatch
         uses: peter-evans/repository-dispatch@v3
         with:

@@ -16,6 +16,11 @@
       "name": "3D试验,"
     },
     {
+      "epgid": "4K修复",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/4K修复.png",
+      "name": "4K修复,"
+    },
+    {
       "epgid": "4K地理",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/4K地理.png",
       "name": "4K地理,"
@@ -34,6 +39,11 @@
       "epgid": "4K通用",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/4K通用.png",
       "name": "4K通用,"
+    },
+    {
+      "epgid": "8K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/8K.png",
+      "name": "8K,"
     },
     {
       "epgid": "A&E",
@@ -121,6 +131,11 @@
       "name": "ANIMAXHD,"
     },
     {
+      "epgid": "ANTV",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ANTV.png",
+      "name": "ANTV,"
+    },
+    {
       "epgid": "AQTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AQTV.png",
       "name": "AQTV,"
@@ -134,6 +149,11 @@
       "epgid": "ARIRANGTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ARIRANGTV.png",
       "name": "ARIRANGTV,160ARIRANGTV,韩国_ARIANGTV,韩国阿里郎"
+    },
+    {
+      "epgid": "ARTN",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ARTN.png",
+      "name": "ARTN,"
     },
     {
       "epgid": "ASIANFOOD",
@@ -269,6 +289,11 @@
       "epgid": "BESTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BESTV.png",
       "name": "BESTV,"
+    },
+    {
+      "epgid": "BESTVLIVE",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BESTVLIVE.png",
+      "name": "BESTVLIVE,"
     },
     {
       "epgid": "BESTV超级体育",
@@ -421,6 +446,11 @@
       "name": "CBN风尚生活,"
     },
     {
+      "epgid": "CBSAT",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CBSAT.png",
+      "name": "CBSAT,"
+    },
+    {
       "epgid": "CBSSPORTSNETWORK",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CBSSPORTSNETWORK.png",
       "name": "CBSSPORTSNETWORK,"
@@ -428,12 +458,12 @@
     {
       "epgid": "CCTV1",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV1.png",
-      "name": "CCTV1,1⃣️,1111,19.CCTV-1综合-1080P,1.CCTV-1综合-1080P,AA,CCTC1综合频道,CCTV,CCTV0001,CCTV_01,CCTV-01综合,CCTV_01综合,CCTV---1,CCTV-1,CCTV_1,CCTV11080,CCTV1[1920*1080],CCTV1-4K,CCTV1-4K1,CCTV1-4K2,CCTV1-4K3,CCTV1-4K4,CCTV1-4K5,CCTV1-4K6,CCTV18M,CCTV18M1080,CCTV199,CCTV1.CN,CCTV1F,CCTV1H,CCTV-1-HD,CCTV1-HD,CCTV-1HD,CCTV1HD,CCTV1「IPTV」,CCTV1MAX16M1080,CCTV-1綜合頻道,CCTV-1_综合,CCTV1-综合,CCTV-1综合,CCTV1综合,CCTV1综合1,CCTV-1综合（1080P）,CCTV1综合HD,CCTV1-综合频道,CCTV-1综合频道,CCTV1综合频道,CCTV-1综合(高清),CCTV-1综合[高清],CCTV1综合高清,CCTV1综合(高清),CCTV1超高清,CCTV1-高清,CCTV1（高清）,CCTV-1高清,CCTV1高清,CCTV1高清综合,CCTV1-高码,CCTV99999,CCTVL,CCTV中央一套,CCTV体育,CCTV综合,CCTV-综合,CCTV综合.备用,CHENDBDB,CHNCCTV1.CN,QWE,中一,中央1,中央①,中央1台,中央一,中央一台,中央一套,中央一套高清,中央电视台1,中央综合,凯悦宾馆CCTV1综合,嘻嘻体委一,大海里的鱼,央视,央视-1,央视1套,实打实的,综合,综合1台,综合一台,聊城,范德萨范德萨"
+      "name": "CCTV1,1⃣️,1111,19.CCTV-1综合-1080P,1.CCTV-1综合-1080P,AA,CCTC1综合频道,CCTV0001,CCTV-01,CCTV_01,CCTV-01-HD,CCTV-01综合,CCTV_01综合,CCTV---1,CCTV-1,CCTV_1,CCTV11080,CCTV1[1920*1080],CCTV1-4K,CCTV1-4K1,CCTV1-4K2,CCTV1-4K3,CCTV1-4K4,CCTV1-4K5,CCTV1-4K6,CCTV18M,CCTV18M1080,CCTV199,CCTV1.CN,CCTV1F,CCTV1H,CCTV-1-HD,CCTV1-HD,CCTV-1HD,CCTV1HD,CCTV1「IPTV」,CCTV1MAX16M1080,CCTV-1綜合頻道,CCTV-1_综合,CCTV1-综合,CCTV-1综合,CCTV1综合,CCTV1综合1,CCTV-1综合（1080P）,CCTV1综合HD,CCTV1-综合频道,CCTV-1综合频道,CCTV1综合频道,CCTV-1综合(高清),CCTV-1综合[高清],CCTV1综合高清,CCTV1综合(高清),CCTV1超高清,CCTV-1-高清,CCTV1-高清,CCTV1（高清）,CCTV-1高清,CCTV1高清,CCTV1高清综合,CCTV1-高码,CCTV99999,CCTVL,CCTV中央一套,CCTV体育,CCTV综合,CCTV-综合,CCTV综合.备用,CHENDBDB,CHNCCTV1.CN,QWE,中一,中央①,中央1台,中央一,中央一台,中央一套,中央一套高清,中央电视台1,中央综合,凯悦宾馆CCTV1综合,嘻嘻体委一,大海里的鱼,央视,央视-1,央视1套,实打实的,综合,综合1台,综合一台,聊城,范德萨范德萨"
     },
     {
       "epgid": "CCTV10",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV10.png",
-      "name": "CCTV10,30.CCTV-10科教-1080P,CCTV-10,CCTV10H,CCTV10HD,CCTV-10科学,CCTV-10科教,CCTV-10_科教,CCTV_10科教,CCTV10科教,CCTV-10高清,CCTV科教,CCTV科教.备用,中央10台,中央十台,中央十套,中央电视台10,中央科教,央视-10,科教10台"
+      "name": "CCTV10,30.CCTV-10科教-1080P,CCTV-10,CCTV10H,CCTV10HD,CCTV-10科学,CCTV-10科教,CCTV-10_科教,CCTV_10科教,CCTV10科教,CCTV10科教HD,CCTV-10高清,CCTV科教,CCTV科教.备用,中央10台,中央十台,中央十套,中央电视台10,中央科教,央视-10,科教10台"
     },
     {
       "epgid": "CCTV11",
@@ -443,12 +473,12 @@
     {
       "epgid": "CCTV12",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV12.png",
-      "name": "CCTV12,32.CCTV-12社会与法-1080P,CCTV-12,CCTV12H,CCTV12HD,CCTV-12法治,CCTV-12社会,CCTV-12社会与法,CCTV-12_社会与法,CCTV-12_社会与法,,CCTV_12社会与法,CCTV12社会与法,CCTV-12社会与法-1080P,CCTV-12社会与法HD,CCTV-12高清,CCTV法制,CCTV法制.备用,中央12台,中央十二套,中央十二高清,中央电视台12,中央社法,央视-12,社会与法12台"
+      "name": "CCTV12,32.CCTV-12社会与法-1080P,CCTV-12,CCTV12H,CCTV12HD,CCTV-12法治,CCTV12法治HD,CCTV-12社会,CCTV-12社会与法,CCTV-12_社会与法,CCTV-12_社会与法,,CCTV_12社会与法,CCTV12社会与法,CCTV-12社会与法-1080P,CCTV-12社会与法HD,CCTV-12高清,CCTV法制,CCTV法制.备用,中央12台,中央十二套,中央十二高清,中央电视台12,中央社法,央视-12,社会与法12台"
     },
     {
       "epgid": "CCTV13",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV13.png",
-      "name": "CCTV13,13新闻,20.CCTV-13新闻-1080P,CCTV-13,CCTV13.CN,CCTV13F,CCTV13H,CCTV13HD,CCTV-13新闻,CCTV-13_新闻,CCTV_13新闻,CCTV13新闻,CCTV-13高清,🆕CCTV13,🆕CCTV新闻,中央13台,中央-13高清,中央新闻,中央新闻高清,中央电视台13,央視新聞,央视-13,央视新闻,新闻13台"
+      "name": "CCTV13,13新闻,20.CCTV-13新闻-1080P,CCTV-13,CCTV13.CN,CCTV13F,CCTV13H,CCTV13HD,CCTV-13新闻,CCTV-13_新闻,CCTV_13新闻,CCTV13新闻,CCTV13新闻HD,CCTV-13高清,🆕CCTV13,🆕CCTV新闻,中央13台,中央-13高清,中央新闻,中央新闻高清,中央电视台13,央視新聞,央视-13,央视新闻,新闻13台"
     },
     {
       "epgid": "CCTV14",
@@ -458,7 +488,7 @@
     {
       "epgid": "CCTV15",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV15.png",
-      "name": "CCTV15,34.CCTV-15音乐-1080P,C15C15,CCTV-15,CCTV15.CN,CCTV15H,CCTV15HD,CCTV-15音乐,CCTV-15_音乐,CCTV_15音乐,CCTV15音乐,CCTV-15音乐HD,CCTV-15高清,CCTV音乐,CCTV音乐HD,CCTV音乐.备用,中央15台,中央15套,中央电视台15,中央音乐,央视-15,音乐15台"
+      "name": "CCTV15,34.CCTV-15音乐-1080P,C15C15,CCTV-15,CCTV15.CN,CCTV15H,CCTV15HD,CCTV-15音乐,CCTV-15_音乐,CCTV_15音乐,CCTV15音乐,CCTV-15音乐HD,CCTV15音乐HD,CCTV-15高清,CCTV音乐,CCTV音乐HD,CCTV音乐.备用,中央15台,中央15套,中央电视台15,中央音乐,央视-15,音乐15台"
     },
     {
       "epgid": "CCTV16",
@@ -488,7 +518,7 @@
     {
       "epgid": "CCTV4",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4.png",
-      "name": "CCTV4,23.CCTV-4中文国际-1080P,CCTV_04中文国际,CCTV-4,CCTV4F,CCTV4H,CCTV4HD,CCTV-4中文,CCTV-4_中文国际,CCTV-4中文国际,CCTV4中文国际,CCTV-4国际,CCTV4国际,CCTV-4高清,CCTV国际,CCTV-国际,CCTV--国际,CCTV国际.备用,CHNCCTV4.CN,中央4台,中央四台,中央四套,中央国际,中央电视台4,中文国际,中文国际4台,央视-4"
+      "name": "CCTV4,23.CCTV-4中文国际-1080P,CCTV_04中文国际,CCTV-4,CCTV~4,CCTV4F,CCTV4H,CCTV4HD,CCTV-4中文,CCTV-4_中文国际,CCTV-4中文国际,CCTV4中文国际,CCTV-4国际,CCTV4国际,CCTV-4高清,CCTV国际,CCTV-国际,CCTV--国际,CCTV国际.备用,CHNCCTV4.CN,中央4台,中央四台,中央四套,中央国际,中央电视台4,中文国际,中文国际4台,央视-4"
     },
     {
       "epgid": "CCTV4AME",
@@ -503,27 +533,27 @@
     {
       "epgid": "CCTV4K",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4K.png",
-      "name": "CCTV4K,CCTV-4K,CCTV4K1,CCTV4K2,CCTV-4K-25P-HLG源,CCTV-4K25P-SDR-百事通源,CCTV4K3,CCTV4K.CN,CCTV4K-HD,CCTV-4K超高清,CCTV4K-超高清1,CCTV4K-超高清2,CCTV4K-超高清3,CCTV4K-超高清F,CCTVUHD,中央4K台,中央超清,央视超清UHD,央视超高清"
+      "name": "CCTV4K,CCTV-4K,CCTV4K1,CCTV4K2,CCTV-4K-25P-HLG源,CCTV-4K25P-SDR-百事通源,CCTV4K3,CCTV4K-50P,CCTV4K.CN,CCTV4K-HD,CCTV-4K超高清,CCTV4K-超高清1,CCTV4K-超高清2,CCTV4K-超高清3,CCTV4K-超高清F,CCTVUHD,中央4K台,中央超清,央视超清UHD,央视超高清"
     },
     {
       "epgid": "CCTV4欧洲",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4欧洲.png",
-      "name": "CCTV4欧洲,CCTV4EUO,CCTV4-中文国际欧洲,CCTV-4中文国际欧洲,CCTV4-国际欧洲,CCTV-4欧洲,中文欧洲,央视欧洲"
+      "name": "CCTV4欧洲,CCTV-04-歐洲台-HD,CCTV4EUO,CCTV4-中文国际欧洲,CCTV-4中文国际欧洲,CCTV4-国际欧洲,CCTV-4欧洲,中文欧洲,央视欧洲"
     },
     {
       "epgid": "CCTV4美洲",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4美洲.png",
-      "name": "CCTV4美洲,CCTV4AME,CCTV4-中文国际美洲,CCTV-4中文国际美洲,CCTV4-国际美洲,CCTV-4美洲,中文美洲,央视美洲"
+      "name": "CCTV4美洲,CCTV-04-美洲台-HD,CCTV4AME,CCTV4-中文国际美洲,CCTV-4中文国际美洲,CCTV4-国际美洲,CCTV-4美洲,中文美洲,央视美洲"
     },
     {
       "epgid": "CCTV5+",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5+.png",
-      "name": "CCTV5+,25.CCTV-5+体育赛事-1080P,CCTV18,CCTV-5+,CCTV-5⁺,CCTV5P,CCTV5PLUS,CCTV-5P体育赛事,CCTV-5+体育,CCTV-5体育+,CCTV-5+体育赛事,CCTV-5⁺体育赛事,CCTV5+体育赛事,CCTV5⁺体育赛事,CCTV-5体育赛事,CCTV-5+_体育赛事,CCTV5+-体育赛事,CCTV-5+体育赛事-1080P,CCTV-5＋体育赛事高清,CCTV5+体育赛视,CCTV5+体育高清,CCTV-5+体赛,CCTV5+赛事,CCTV-5+高清,CCTV-5＋高清,CCTV5+ 高清,CCTV赛事,CCTV赛事.备用,中央赛事,体育赛事,咪咕视频-21,央视-5+"
+      "name": "CCTV5+,25.CCTV-5+体育赛事-1080P,CCTV18,CCTV-5+,CCTV-5⁺,CCTV5P,CCTV-5P体育赛事,CCTV-5+体育,CCTV-5体育+,CCTV-5+体育赛事,CCTV-5⁺体育赛事,CCTV5+体育赛事,CCTV5⁺体育赛事,CCTV-5体育赛事,CCTV-5+_体育赛事,CCTV5+-体育赛事,CCTV-5+体育赛事-1080P,CCTV-5＋体育赛事高清,CCTV5+体育赛视,CCTV5+体育高清,CCTV-5+体赛,CCTV5+赛事,CCTV-5+高清,CCTV-5⁺高清,CCTV-5＋高清,CCTV5+ 高清,CCTV赛事,CCTV赛事.备用,中央赛事,体育赛事,咪咕视频-21,央视-5+"
     },
     {
       "epgid": "CCTV5",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png",
-      "name": "CCTV5,24.CCTV-5体育-1080P,CCTV_05体育,CCTV-5,CCTV54K,CCTV5-4K,CCTV5H,CCTV-5HD,CCTV5HD,CCTV5HD1,CCTV5HD2,CCTV-5_体育,CCTV-5体育,CCTV5体育,CCTV-5体育-1080P,CCTV5＋赛事,CCTV-5 高清,CCTV-5高清,CCTV体育.备用,中央5台,中央五台,中央五套,中央体育,中央电视台5,体育5台,央视-5,央视体育"
+      "name": "CCTV5,24.CCTV-5体育-1080P,CCTV_05体育,CCTV-5,CCTV54K,CCTV5-4K,CCTV5H,CCTV-5HD,CCTV5HD,CCTV5HD1,CCTV5HD2,CCTV5PLUS,CCTV-5_体育,CCTV-5体育,CCTV5体育,CCTV-5体育-1080P,CCTV5＋赛事,CCTV-5 高清,CCTV-5高清,CCTV体育.备用,中央5台,中央五台,中央五套,中央体育,中央电视台5,体育5台,央视-5,央视体育"
     },
     {
       "epgid": "CCTV6",
@@ -548,7 +578,7 @@
     {
       "epgid": "CCTV9",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV9.png",
-      "name": "CCTV9,29.CCTV-9纪录-1080P,CCTV_09纪录,CCTV-9,CCTV9H,CCTV9HD,CCTV-9_纪录,CCTV-9纪录,CCTV9纪录,CCTV-9记录,CCTV-9高清,CCTV纪录,CCTV纪录.备用,中央9台,中央九台,中央九套,中央电视台9,中央记录,中央记录高清,央视-9,纪录9台,记录9台"
+      "name": "CCTV9,29.CCTV-9纪录-1080P,CCTV_09纪录,CCTV-9,CCTV9H,CCTV9HD,CCTV9-TVMAO,CCTV-9_纪录,CCTV-9纪录,CCTV9纪录,CCTV-9纪录HD,CCTV-9记录,CCTV-9高清,CCTV纪录,CCTV纪录.备用,中央9台,中央九台,中央九套,中央电视台9,中央记录,中央记录高清,央视-9,纪录9台,记录9台"
     },
     {
       "epgid": "CCTV娱乐",
@@ -561,34 +591,44 @@
       "name": "CCTV戏曲,"
     },
     {
+      "epgid": "CCTV第一剧场",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV第一剧场.png",
+      "name": "CCTV第一剧场,第一剧场HD"
+    },
+    {
       "epgid": "CDTV1",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV1.png",
-      "name": "CDTV1,CDTV1新闻综合,CDTV-1综合,成都新闻综合,成都综合,成都综合高清"
+      "name": "CDTV1,CDTV-01,CDTV1新闻综合,CDTV-1综合,成都新闻综合,成都综合,成都综合高清"
     },
     {
       "epgid": "CDTV2",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV2.png",
-      "name": "CDTV2,CDTV-2经济,CDTV2经济资讯,成都经济,成都经济咨询,成都经济资讯"
+      "name": "CDTV2,CDTV-02,CDTV-2经济,CDTV2经济资讯,成都经济,成都经济咨询,成都经济资讯"
     },
     {
       "epgid": "CDTV3",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV3.png",
-      "name": "CDTV3,CDTV-3生活,CDTV3都市生活,成都生活,成都生活高清,成都都市,成都都市生活"
+      "name": "CDTV3,CDTV-03,CDTV-3生活,CDTV3都市生活,成都生活,成都生活高清,成都都市,成都都市生活"
     },
     {
       "epgid": "CDTV4",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV4.png",
-      "name": "CDTV4,CDTV-4影视,CDTV4影视文艺,成都影视,成都影视文艺"
+      "name": "CDTV4,CDTV-04,CDTV-4影视,CDTV4影视文艺,成都影视,成都影视文艺"
     },
     {
       "epgid": "CDTV5",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV5.png",
-      "name": "CDTV5,CDTV-5公共,CDTV5公共高清,成都公共,成都公共频道,成都公共高清"
+      "name": "CDTV5,CDTV-05,CDTV-5公共,CDTV5公共高清,成都公共,成都公共频道,成都公共高清"
     },
     {
       "epgid": "CDTV6",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV6.png",
-      "name": "CDTV6,CDTV6少儿,CDTV6少儿频道,成都少儿,成都少儿频道"
+      "name": "CDTV6,CDTV-06,CDTV6少儿,CDTV6少儿频道,成都少儿,成都少儿频道"
+    },
+    {
+      "epgid": "CELESTIALMOVIES.HK",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CELESTIALMOVIES.HK.png",
+      "name": "CELESTIALMOVIES.HK,"
     },
     {
       "epgid": "CETV1",
@@ -618,7 +658,7 @@
     {
       "epgid": "CGTN",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png",
-      "name": "CGTN,73.CGTN-1080P,CCTV-NEWS,CGTN.CN,CGTN-NEWS,CGTN中国国际,CGTN国际,CGTN新闻,CGTN-新闻,CGTN英语,CGTN-英语新闻,CGTVIPV6,国际英语,环球电视"
+      "name": "CGTN,73.CGTN-1080P,CCTV-NEWS,CGTN.CN,CGTN-NEWS,CGTN中国国际,CGTN国际,CGTN新闻,CGTN-新闻,CGTN-英語-HD,CGTN英语,CGTN-英语新闻,CGTN高清,CGTVIPV6,国际英语,环球电视"
     },
     {
       "epgid": "CGTNDOC",
@@ -633,17 +673,17 @@
     {
       "epgid": "CGTN俄语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN俄语.png",
-      "name": "CGTN俄语,76.CGTN俄语-1080P,CGTNPУССКИЙ,CGTNРУССКИЙ,CGTN-俄罗斯语,CGTN-俄语,CGTN-俄语国际,国际俄语,环球电视俄语"
+      "name": "CGTN俄语,76.CGTN俄语-1080P,CGTNPУССКИЙ,CGTNРУССКИЙ,CGTN-РУССКИЙ俄语,CGTN-俄罗斯语,CGTN-俄語-HD,CGTN-俄语,CGTN-俄语国际,国际俄语,环球电视俄语"
     },
     {
       "epgid": "CGTN法语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN法语.png",
-      "name": "CGTN法语,77.CGTN法语-1080P,CGTNFRANÇAIS,CGTN法语,CGTN-法语,CGTN-法语国际,国际法语,环球电视法语"
+      "name": "CGTN法语,77.CGTN法语-1080P,CGTNFRANÇAIS,CGTN-FRANCAIS法语,CGTN-法語-HD,CGTN法语,CGTN-法语,CGTN-法语国际,国际法语,环球电视法语"
     },
     {
       "epgid": "CGTN纪录",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN纪录.png",
-      "name": "CGTN纪录,CGTN-DOCUMENTARY,CGTNDOCUMENTARY,CGTN-DOCUMENTARY高清,CGTN纪录,CGTN-纪录,CGTN-纪录国际,CGTN-纪录国际版,环球电视纪录"
+      "name": "CGTN纪录,CGTN-DOC-HD,CGTN-DOCUMENTARY,CGTNDOCUMENTARY,CGTN-DOCUMENTARY纪实,CGTN-DOCUMENTARY高清,CGTN-纪实,CGTN纪录,CGTN-纪录,CGTN-纪录国际,CGTN-纪录国际版,环球电视纪录"
     },
     {
       "epgid": "CGTN英语",
@@ -658,7 +698,7 @@
     {
       "epgid": "CGTN西语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN西语.png",
-      "name": "CGTN西语,78.CGTN西班牙语-1080P,CGTNESPAÑOL,CGTN西班牙,CGTN西班牙语,CGTN-西班牙语,CGTN-西班牙语国际,国际西语,环球电视西语"
+      "name": "CGTN西语,78.CGTN西班牙语-1080P,CGTNESPAÑOL,CGTN-ESPAÑOL西班牙语,CGTN西班牙,CGTN西班牙语,CGTN-西班牙语,CGTN-西班牙语国际,CGTN-西語-HD,国际西语,环球电视西语"
     },
     {
       "epgid": "CGTN记录",
@@ -673,7 +713,7 @@
     {
       "epgid": "CGTN阿语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN阿语.png",
-      "name": "CGTN阿语,75.CGTN阿拉伯语-1080P,CGTN-العربية,CGTNالعربية,CGTN阿拉伯语,CGTN-阿拉伯语,CGTN-阿拉伯语国际,国际阿语,环球电视阿语"
+      "name": "CGTN阿语,75.CGTN阿拉伯语-1080P,CGTN-العربية,CGTNالعربية,CGTN-العربية阿拉伯语,CGTN阿拉伯语,CGTN-阿拉伯语,CGTN-阿拉伯语国际,CGTN-阿語-HD,国际阿语,环球电视阿语"
     },
     {
       "epgid": "CHAMPIONTV1",
@@ -688,7 +728,7 @@
     {
       "epgid": "CHANNELNEWSASIA",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHANNELNEWSASIA.png",
-      "name": "CHANNELNEWSASIA,153CHANNELNEWSASIA,CNA,亚洲新闻台,新加坡_CNA"
+      "name": "CHANNELNEWSASIA,153CHANNELNEWSASIA,亚洲新闻台,新加坡_CNA"
     },
     {
       "epgid": "CHANNELV",
@@ -698,12 +738,12 @@
     {
       "epgid": "CHC动作电影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC动作电影.png",
-      "name": "CHC动作电影,CHCATV,CHC动作,📀CHC动作电影,CHC-动作电影,CHC动作电影F,CHC动作电影IPV6"
+      "name": "CHC动作电影,CHCATV,CHC动作,📀CHC动作电影,CHC-动作电影,CHC动作电影F,CHC动作电影HD,CHC动作电影IPV6,CHC-動作電影-HD,动作电影HD"
     },
     {
       "epgid": "CHC家庭影院",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC家庭影院.png",
-      "name": "CHC家庭影院,CHCTV,CHC家庭,📀CHC家庭影院,CHC-家庭影院,CHC家庭影院F,CHC家庭影院IPV6,CHC家庭电影"
+      "name": "CHC家庭影院,CHCTV,CHC家庭,📀CHC家庭影院,CHC-家庭影院,CHC家庭影院F,CHC-家庭影院-HD,CHC家庭影院HD,CHC家庭影院IPV6,CHC家庭电影,家庭影院HD"
     },
     {
       "epgid": "CHC家庭电影",
@@ -718,7 +758,7 @@
     {
       "epgid": "CHC高清电影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC高清电影.png",
-      "name": "CHC高清电影,CHCHD,CHC影迷电影高清,CHC高清,📀CHC高清电影,CHC-高清电影,CHC高清电影F,CHC高清电影IPV6"
+      "name": "CHC高清电影,CHCHD,CHC影迷电影,CHC影迷电影HD,CHC影迷电影高清,CHC-影迷電影-HD,CHC高清,📀CHC高清电影,CHC-高清电影,CHC高清电影F,CHC高清电影IPV6"
     },
     {
       "epgid": "CHONGQING",
@@ -1016,6 +1056,11 @@
       "name": "CTIENTERTAINMENT,"
     },
     {
+      "epgid": "CTINEWS.TW",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CTINEWS.TW.png",
+      "name": "CTINEWS.TW,"
+    },
+    {
       "epgid": "CTIVARIETY",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CTIVARIETY.png",
       "name": "CTIVARIETY,"
@@ -1044,6 +1089,11 @@
       "epgid": "DAZN",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DAZN.png",
       "name": "DAZN,"
+    },
+    {
+      "epgid": "DEFAULT",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DEFAULT.png",
+      "name": "DEFAULT,"
     },
     {
       "epgid": "DESTINATIONAMERICA",
@@ -1339,6 +1389,11 @@
       "epgid": "EBCFINANCIALNEWS",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EBCFINANCIALNEWS.png",
       "name": "EBCFINANCIALNEWS,"
+    },
+    {
+      "epgid": "EBCMOVIE.TW",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EBCMOVIE.TW.png",
+      "name": "EBCMOVIE.TW,"
     },
     {
       "epgid": "EBCMOVIES",
@@ -1961,6 +2016,11 @@
       "name": "GDTVSHAO,"
     },
     {
+      "epgid": "GENIUSGOGOGO.TW",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GENIUSGOGOGO.TW.png",
+      "name": "GENIUSGOGOGO.TW,"
+    },
+    {
       "epgid": "GINXESPORTSTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GINXESPORTSTV.png",
       "name": "GINXESPORTSTV,"
@@ -1969,6 +2029,11 @@
       "epgid": "GINX电子体育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GINX电子体育.png",
       "name": "GINX电子体育,"
+    },
+    {
+      "epgid": "GLOBALNEWS.TW",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GLOBALNEWS.TW.png",
+      "name": "GLOBALNEWS.TW,"
     },
     {
       "epgid": "GLOBALNEWS",
@@ -2216,6 +2281,11 @@
       "name": "HBO温馨家庭,"
     },
     {
+      "epgid": "HBTV",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBTV.png",
+      "name": "HBTV,"
+    },
+    {
       "epgid": "HDTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HDTV.png",
       "name": "HDTV,"
@@ -2458,7 +2528,7 @@
     {
       "epgid": "HUBEI7",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HUBEI7.png",
-      "name": "HUBEI7,湖北公共新闻"
+      "name": "HUBEI7,"
     },
     {
       "epgid": "HUBEI8",
@@ -2519,6 +2589,11 @@
       "epgid": "IFUN动漫",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IFUN动漫.png",
       "name": "IFUN动漫,"
+    },
+    {
+      "epgid": "IGITV",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IGITV.png",
+      "name": "IGITV,"
     },
     {
       "epgid": "IHOT爱世界",
@@ -2891,14 +2966,9 @@
       "name": "ITV4,"
     },
     {
-      "epgid": "J&TSTATION",
-      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/J&TSTATION.png",
-      "name": "J&TSTATION,"
-    },
-    {
       "epgid": "J2",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/J2.png",
-      "name": "J2,TVB J2,TVBJ2,TVBPLUS,无线J2"
+      "name": "J2,TVB J2,TVBJ2,无线J2"
     },
     {
       "epgid": "JAPANEWS24",
@@ -3056,6 +3126,11 @@
       "name": "KANGBA,"
     },
     {
+      "epgid": "KBSWORLD",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/KBSWORLD.png",
+      "name": "KBSWORLD,"
+    },
+    {
       "epgid": "KIX",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/KIX.png",
       "name": "KIX,"
@@ -3064,6 +3139,11 @@
       "epgid": "KMTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/KMTV.png",
       "name": "KMTV,"
+    },
+    {
+      "epgid": "KOREATV",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/KOREATV.png",
+      "name": "KOREATV,"
     },
     {
       "epgid": "LALIGATVHD",
@@ -3166,6 +3246,11 @@
       "name": "LOUPE,"
     },
     {
+      "epgid": "LOUPE4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LOUPE4K.png",
+      "name": "LOUPE4K,"
+    },
+    {
       "epgid": "LOVENARURE4K",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LOVENARURE4K.png",
       "name": "LOVENARURE4K,"
@@ -3219,6 +3304,11 @@
       "epgid": "LXZHTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LXZHTV.png",
       "name": "LXZHTV,"
+    },
+    {
+      "epgid": "M2",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/M2.png",
+      "name": "M2,"
     },
     {
       "epgid": "MANDIJAPAN",
@@ -3521,6 +3611,16 @@
       "name": "NANFANG,"
     },
     {
+      "epgid": "NASAPUBLIC",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NASAPUBLIC.png",
+      "name": "NASAPUBLIC,"
+    },
+    {
+      "epgid": "NASATVMEDIA",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NASATVMEDIA.png",
+      "name": "NASATVMEDIA,"
+    },
+    {
       "epgid": "NATGEO",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NATGEO.png",
       "name": "NATGEO,"
@@ -3551,6 +3651,11 @@
       "name": "NBATV,"
     },
     {
+      "epgid": "NBCCHICAGONEWS",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NBCCHICAGONEWS.png",
+      "name": "NBCCHICAGONEWS,"
+    },
+    {
       "epgid": "NEWTV东北热剧",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV东北热剧.png",
       "name": "NEWTV东北热剧,"
@@ -3578,7 +3683,12 @@
     {
       "epgid": "NEWTV动作电影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV动作电影.png",
-      "name": "NEWTV动作电影,动作电影"
+      "name": "NEWTV动作电影,"
+    },
+    {
+      "epgid": "NEWTV动画王国",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV动画王国.png",
+      "name": "NEWTV动画王国,"
     },
     {
       "epgid": "NEWTV古装剧场",
@@ -3646,6 +3756,11 @@
       "name": "NEWTV炫舞未来,"
     },
     {
+      "epgid": "NEWTV热播精选",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV热播精选.png",
+      "name": "NEWTV热播精选,NEWTV东北热剧,NEWTV海外剧场"
+    },
+    {
       "epgid": "NEWTV爱情喜剧",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV爱情喜剧.png",
       "name": "NEWTV爱情喜剧,爱情喜剧"
@@ -3676,6 +3791,21 @@
       "name": "NEWTV精品萌宠,"
     },
     {
+      "epgid": "NEWTV精品记录",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV精品记录.png",
+      "name": "NEWTV精品记录,"
+    },
+    {
+      "epgid": "NEWTV精彩综艺",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV精彩综艺.png",
+      "name": "NEWTV精彩综艺,"
+    },
+    {
+      "epgid": "NEWTV精彩轮播",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV精彩轮播.png",
+      "name": "NEWTV精彩轮播,"
+    },
+    {
       "epgid": "NEWTV超级体育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV超级体育.png",
       "name": "NEWTV超级体育,"
@@ -3694,6 +3824,11 @@
       "epgid": "NEWTV超级综艺",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV超级综艺.png",
       "name": "NEWTV超级综艺,"
+    },
+    {
+      "epgid": "NEWTV运动健身",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NEWTV运动健身.png",
+      "name": "NEWTV运动健身,"
     },
     {
       "epgid": "NEWTV金牌综艺",
@@ -3901,6 +4036,11 @@
       "name": "OXYGENTRUECRIME,"
     },
     {
+      "epgid": "PBS",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/PBS.png",
+      "name": "PBS,"
+    },
+    {
       "epgid": "PDTV",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/PDTV.png",
       "name": "PDTV,"
@@ -4096,6 +4236,16 @@
       "name": "RTHK35,"
     },
     {
+      "epgid": "RTHKTV31.HK",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/RTHKTV31.HK.png",
+      "name": "RTHKTV31.HK,"
+    },
+    {
+      "epgid": "RTHKTV32.HK",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/RTHKTV32.HK.png",
+      "name": "RTHKTV32.HK,"
+    },
+    {
       "epgid": "RTNEWS",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/RTNEWS.png",
       "name": "RTNEWS,"
@@ -4128,32 +4278,32 @@
     {
       "epgid": "SCTV2",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV2.png",
-      "name": "SCTV2,SCTV-02经济,SCTV-2,SCTV3文化旅游,四川文化旅游,四川文旅,四川文旅高清,四川电影"
+      "name": "SCTV2,SCTV-02经济,SCTV3文化旅游,四川文化旅游,四川文旅,四川文旅高清,四川电影"
     },
     {
       "epgid": "SCTV3",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV3.png",
-      "name": "SCTV3,SCTV2经济高清,SCTV-3,四川文化,四川经,四川经济,四川经济频道,四川经济高清,四川经视"
+      "name": "SCTV3,SCTV-03,SCTV2经济高清,四川文化,四川经,四川经济,四川经济频道,四川经济高清,四川经视"
     },
     {
       "epgid": "SCTV4",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV4.png",
-      "name": "SCTV4,SCTV4新闻高清,四川新闻,四川新闻资讯,四川新闻高清"
+      "name": "SCTV4,SCTV-04,SCTV4新闻高清,四川新闻,四川新闻资讯,四川新闻高清"
     },
     {
       "epgid": "SCTV5",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV5.png",
-      "name": "SCTV5,SCTV5影视文艺,四川影视,四川影视文艺,四川影视高清"
+      "name": "SCTV5,SCTV-05,SCTV5影视文艺,四川影视,四川影视文艺,四川影视高清"
     },
     {
       "epgid": "SCTV7",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV7.png",
-      "name": "SCTV7,SCTV-7,SCTV7妇女儿童,四川儿童,四川儿童高清,四川妇儿,四川妇女,四川妇女儿童"
+      "name": "SCTV7,SCTV-07,SCTV-7,SCTV7妇女儿童,四川儿童,四川儿童高清,四川妇儿,四川妇女,四川妇女儿童"
     },
     {
       "epgid": "SCTV8",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV8.png",
-      "name": "SCTV8,SCTV8科教高清,四川科教,四川科教频道,四川科教高清"
+      "name": "SCTV8,SCTV8科教高清,四川科教频道,四川科教高清"
     },
     {
       "epgid": "SCTV9",
@@ -4681,6 +4831,11 @@
       "name": "TCM,"
     },
     {
+      "epgid": "TDMOUMUN.MO",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TDMOUMUN.MO.png",
+      "name": "TDMOUMUN.MO,"
+    },
+    {
       "epgid": "TECHSTORM",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TECHSTORM.png",
       "name": "TECHSTORM,"
@@ -4984,6 +5139,11 @@
       "epgid": "USANETWORK",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/USANETWORK.png",
       "name": "USANETWORK,"
+    },
+    {
+      "epgid": "V2",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/V2.png",
+      "name": "V2,"
     },
     {
       "epgid": "VARIETY1",
@@ -5401,6 +5561,11 @@
       "name": "三佳购物,"
     },
     {
+      "epgid": "三原综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三原综合.png",
+      "name": "三原综合,"
+    },
+    {
       "epgid": "三圣",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三圣.png",
       "name": "三圣,"
@@ -5419,6 +5584,11 @@
       "epgid": "三明新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三明新闻.png",
       "name": "三明新闻,"
+    },
+    {
+      "epgid": "三明综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三明综合.png",
+      "name": "三明综合,"
     },
     {
       "epgid": "三沙卫视",
@@ -5523,17 +5693,27 @@
     {
       "epgid": "上海纪实",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海纪实.png",
-      "name": "上海纪实,上视纪实,纪实人文"
+      "name": "上海纪实,上视纪实"
     },
     {
       "epgid": "上海纪实人文",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海纪实人文.png",
-      "name": "上海纪实人文,纪实人文F"
+      "name": "上海纪实人文,纪实人文,纪实人文F"
     },
     {
       "epgid": "上海都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海都市.png",
       "name": "上海都市,上海都市频道,东方都市,都市频道,都市频道HD"
+    },
+    {
+      "epgid": "上虞新商都",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上虞新商都.png",
+      "name": "上虞新商都,"
+    },
+    {
+      "epgid": "上虞新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上虞新闻综合.png",
+      "name": "上虞新闻综合,"
     },
     {
       "epgid": "上视新闻",
@@ -5566,9 +5746,19 @@
       "name": "东北戏曲,"
     },
     {
+      "epgid": "东北热剧",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东北热剧.png",
+      "name": "东北热剧,"
+    },
+    {
       "epgid": "东南卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东南卫视.png",
       "name": "东南卫视,60.福建东南卫视-1080P,东南卫视HD,东南电视台,福建东南卫视,福建东南卫视高清,福建卫视HD"
+    },
+    {
+      "epgid": "东台综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东台综合.png",
+      "name": "东台综合,"
     },
     {
       "epgid": "东山",
@@ -5578,7 +5768,12 @@
     {
       "epgid": "东方卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方卫视.png",
-      "name": "东方卫视,41.上海东方卫视-1080P,上海东方卫视,上海卫视,上海卫视HD,东方卫视F,东方卫视HD,东方电视台"
+      "name": "东方卫视,41.上海东方卫视-1080P,DFWS,上海东方卫视,上海卫视,上海卫视HD,东方卫视4K,东方卫视F,东方卫视HD,东方电视台,东方超高清,東方衛視"
+    },
+    {
+      "epgid": "东方卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方卫视4K.png",
+      "name": "东方卫视4K,"
     },
     {
       "epgid": "东方卫视国际",
@@ -5666,6 +5861,11 @@
       "name": "东森超视,033東森超視,超視"
     },
     {
+      "epgid": "东海新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东海新闻.png",
+      "name": "东海新闻,"
+    },
+    {
       "epgid": "东莞新闻综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东莞新闻综合.png",
       "name": "东莞新闻综合,"
@@ -5674,6 +5874,16 @@
       "epgid": "东莞生活资讯",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东莞生活资讯.png",
       "name": "东莞生活资讯,"
+    },
+    {
+      "epgid": "东阳影视生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东阳影视生活.png",
+      "name": "东阳影视生活,"
+    },
+    {
+      "epgid": "东阳新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东阳新闻综合.png",
+      "name": "东阳新闻综合,"
     },
     {
       "epgid": "东风",
@@ -5713,7 +5923,7 @@
     {
       "epgid": "中国天气",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中国天气.png",
-      "name": "中国天气,CWTV-中国气象,中国气象,中国气象标清"
+      "name": "中国天气,CWTV-中国气象,中国气象,中国气象标清,中國天氣-HD"
     },
     {
       "epgid": "中国教育1",
@@ -5858,7 +6068,7 @@
     {
       "epgid": "中视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中视.png",
-      "name": "中视,010中視,JW,[TW]中视,[TW]中视LINE1,中視,台湾中视"
+      "name": "中视,010中視,JW,[TW]中视,[TW]中视LINE1,中視,中視CTV,台湾中视"
     },
     {
       "epgid": "中视新闻",
@@ -5881,9 +6091,29 @@
       "name": "中视购物,"
     },
     {
+      "epgid": "临江综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/临江综合.png",
+      "name": "临江综合,"
+    },
+    {
       "epgid": "临沂综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/临沂综合.png",
       "name": "临沂综合,"
+    },
+    {
+      "epgid": "临沧公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/临沧公共.png",
+      "name": "临沧公共,"
+    },
+    {
+      "epgid": "临沧新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/临沧新闻综合.png",
+      "name": "临沧新闻综合,"
+    },
+    {
+      "epgid": "临潼综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/临潼综合.png",
+      "name": "临潼综合,"
     },
     {
       "epgid": "丹东",
@@ -5894,6 +6124,31 @@
       "epgid": "丹寨综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/丹寨综合.png",
       "name": "丹寨综合,"
+    },
+    {
+      "epgid": "丹阳新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/丹阳新闻.png",
+      "name": "丹阳新闻,"
+    },
+    {
+      "epgid": "丽水新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/丽水新闻综合.png",
+      "name": "丽水新闻综合,"
+    },
+    {
+      "epgid": "义乌公共文艺",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/义乌公共文艺.png",
+      "name": "义乌公共文艺,"
+    },
+    {
+      "epgid": "义乌商贸频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/义乌商贸频道.png",
+      "name": "义乌商贸频道,"
+    },
+    {
+      "epgid": "义乌新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/义乌新闻综合.png",
+      "name": "义乌新闻综合,"
     },
     {
       "epgid": "之江纪录",
@@ -5931,6 +6186,16 @@
       "name": "乐山公共,"
     },
     {
+      "epgid": "乐山文旅",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乐山文旅.png",
+      "name": "乐山文旅,"
+    },
+    {
+      "epgid": "乐山新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乐山新闻.png",
+      "name": "乐山新闻,"
+    },
+    {
       "epgid": "乐山新闻综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乐山新闻综合.png",
       "name": "乐山新闻综合,"
@@ -5938,7 +6203,7 @@
     {
       "epgid": "乐游",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乐游.png",
-      "name": "乐游,SITV乐游"
+      "name": "乐游,SITV乐游,上海乐游HD,全纪实HD"
     },
     {
       "epgid": "九江",
@@ -5949,6 +6214,16 @@
       "epgid": "书画",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/书画.png",
       "name": "书画,书画频道"
+    },
+    {
+      "epgid": "乾县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/乾县综合.png",
+      "name": "乾县综合,"
+    },
+    {
+      "epgid": "二更视频",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/二更视频.png",
+      "name": "二更视频,"
     },
     {
       "epgid": "云南公共",
@@ -5991,9 +6266,19 @@
       "name": "云南生活资讯,"
     },
     {
+      "epgid": "云南移动电视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/云南移动电视.png",
+      "name": "云南移动电视,"
+    },
+    {
       "epgid": "云南都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/云南都市.png",
       "name": "云南都市,"
+    },
+    {
+      "epgid": "云和新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/云和新闻综合.png",
+      "name": "云和新闻综合,"
     },
     {
       "epgid": "云浮公共",
@@ -6043,7 +6328,7 @@
     {
       "epgid": "亚洲新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/亚洲新闻.png",
-      "name": "亚洲新闻,"
+      "name": "亚洲新闻,CNA"
     },
     {
       "epgid": "亚洲旅游",
@@ -6091,6 +6376,16 @@
       "name": "仙游,"
     },
     {
+      "epgid": "伊春综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/伊春综合.png",
+      "name": "伊春综合,"
+    },
+    {
+      "epgid": "伊通综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/伊通综合.png",
+      "name": "伊通综合,"
+    },
+    {
       "epgid": "优优宝贝",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/优优宝贝.png",
       "name": "优优宝贝,"
@@ -6116,6 +6411,21 @@
       "name": "体育赛事,"
     },
     {
+      "epgid": "余姚姚江文化",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/余姚姚江文化.png",
+      "name": "余姚姚江文化,"
+    },
+    {
+      "epgid": "余姚新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/余姚新闻综合.png",
+      "name": "余姚新闻综合,"
+    },
+    {
+      "epgid": "余杭新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/余杭新闻综合.png",
+      "name": "余杭新闻综合,"
+    },
+    {
       "epgid": "佛冈",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/佛冈.png",
       "name": "佛冈,"
@@ -6131,9 +6441,14 @@
       "name": "佛坪,"
     },
     {
+      "epgid": "佛坪综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/佛坪综合.png",
+      "name": "佛坪综合,"
+    },
+    {
       "epgid": "佛山公共",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/佛山公共.png",
-      "name": "佛山公共,"
+      "name": "佛山公共,佛山城市生活"
     },
     {
       "epgid": "佛山南海",
@@ -6154,6 +6469,31 @@
       "epgid": "佛山顺德",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/佛山顺德.png",
       "name": "佛山顺德,"
+    },
+    {
+      "epgid": "佳县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/佳县综合.png",
+      "name": "佳县综合,"
+    },
+    {
+      "epgid": "佳木斯综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/佳木斯综合.png",
+      "name": "佳木斯综合,"
+    },
+    {
+      "epgid": "保山公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/保山公共.png",
+      "name": "保山公共,"
+    },
+    {
+      "epgid": "保山新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/保山新闻综合.png",
+      "name": "保山新闻综合,"
+    },
+    {
+      "epgid": "保山科教",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/保山科教.png",
+      "name": "保山科教,"
     },
     {
       "epgid": "保康文化旅游",
@@ -6189,6 +6529,11 @@
       "epgid": "信宜",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/信宜.png",
       "name": "信宜,"
+    },
+    {
+      "epgid": "健身",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/健身.png",
+      "name": "健身,"
     },
     {
       "epgid": "僵尸电影",
@@ -6301,6 +6646,16 @@
       "name": "公视新闻,"
     },
     {
+      "epgid": "六盘水公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/六盘水公共.png",
+      "name": "六盘水公共,"
+    },
+    {
+      "epgid": "六盘水新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/六盘水新闻综合.png",
+      "name": "六盘水新闻综合,"
+    },
+    {
       "epgid": "兰州文旅",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/兰州文旅.png",
       "name": "兰州文旅,"
@@ -6324,6 +6679,11 @@
       "epgid": "兴安",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/兴安.png",
       "name": "兴安,"
+    },
+    {
+      "epgid": "兴平综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/兴平综合.png",
+      "name": "兴平综合,"
     },
     {
       "epgid": "兵器科技",
@@ -6396,6 +6756,11 @@
       "name": "军事,"
     },
     {
+      "epgid": "农业致富",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/农业致富.png",
+      "name": "农业致富,"
+    },
+    {
       "epgid": "农林卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/农林卫视.png",
       "name": "农林卫视,"
@@ -6433,7 +6798,7 @@
     {
       "epgid": "凤凰中文",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/凤凰中文.png",
-      "name": "凤凰中文,222,83.凤凰中文-1080P,PHOENIXCHINESECHANNEL.HK,🇭🇰凤凰中文,凤凰中文2,凤凰中文5,凤凰中文F,凤凰中文「IPV6」,凤凰中文可回看,凤凰卫视,凤凰卫视中文台,香港凤凰中文,鳳凰衛視中文台"
+      "name": "凤凰中文,222,83.凤凰中文-1080P,PHOENIXCHINESECHANNEL.HK,PHOENIX-CN,🇭🇰凤凰中文,凤凰中文2,凤凰中文5,凤凰中文F,凤凰中文「IPV6」,凤凰中文可回看,凤凰卫视,凤凰卫视中文台,香港凤凰中文,鳳凰衛視中文台"
     },
     {
       "epgid": "凤凰卫视中文",
@@ -6463,12 +6828,12 @@
     {
       "epgid": "凤凰资讯",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/凤凰资讯.png",
-      "name": "凤凰资讯,84.凤凰资讯-1080P,凤凰卫视资讯,凤凰卫视资讯台,🇭🇰凤凰资讯,凤凰资讯2,凤凰资讯5,凤凰资讯F,凤凰资讯HD,凤凰资讯「IPV6」,凤凰资讯台,香港凤凰资讯"
+      "name": "凤凰资讯,84.凤凰资讯-1080P,PHOENIX-NEWS,凤凰卫视资讯,凤凰卫视资讯台,🇭🇰凤凰资讯,凤凰资讯2,凤凰资讯5,凤凰资讯F,凤凰资讯HD,凤凰资讯「IPV6」,凤凰资讯台,香港凤凰资讯,鳳凰衛視資訊台"
     },
     {
       "epgid": "凤凰香港",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/凤凰香港.png",
-      "name": "凤凰香港,85.凤凰香港-720P,凤凰中文.备用,凤凰卫视香港台,🇭🇰凤凰香港,凤凰香港F,凤凰香港「IPV6」,凤凰香港台,香港凤凰香港"
+      "name": "凤凰香港,85.凤凰香港-720P,PHOENIX-HK,凤凰中文.备用,凤凰卫视香港台,🇭🇰凤凰香港,凤凰香港F,凤凰香港「IPV6」,凤凰香港台,香港凤凰香港,鳳凰衛視香港台"
     },
     {
       "epgid": "凤县",
@@ -6484,6 +6849,16 @@
       "epgid": "凤翔",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/凤翔.png",
       "name": "凤翔,"
+    },
+    {
+      "epgid": "凤翔综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/凤翔综合.png",
+      "name": "凤翔综合,"
+    },
+    {
+      "epgid": "凯里综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/凯里综合.png",
+      "name": "凯里综合,"
     },
     {
       "epgid": "创世电视",
@@ -6511,6 +6886,11 @@
       "name": "动物星球,021動物星球,ANIMAL PLANET,ANIMALPLANETTV,[TW]动物星球ANIMALPLANET,[TW]动物星球ANIMALPLANETLINE1,动物星球(英)"
     },
     {
+      "epgid": "动画",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/动画.png",
+      "name": "动画,"
+    },
+    {
       "epgid": "劲爆体育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/劲爆体育.png",
       "name": "劲爆体育,SITV-4劲爆体育,SITV劲爆体育"
@@ -6519,6 +6899,11 @@
       "epgid": "勉县",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/勉县.png",
       "name": "勉县,"
+    },
+    {
+      "epgid": "勉县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/勉县综合.png",
+      "name": "勉县综合,"
     },
     {
       "epgid": "包头新闻综合",
@@ -6588,7 +6973,7 @@
     {
       "epgid": "北京卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视.png",
-      "name": "北京卫视,38.北京卫视-1080P,BTV北京卫视,🇨🇳北京卫视,北京卫视16M1,北京卫视F,北京卫视HD,北京卫视MAX16M,北京卫视汉化,北京电视台,长兴旅店北京卫视"
+      "name": "北京卫视,38.北京卫视-1080P,BTV北京卫视,🇨🇳北京卫视,北京卫视16M1,北京卫视4K,北京卫视F,北京卫视HD,北京卫视MAX16M,北京卫视汉化,北京电视台,长兴旅店北京卫视"
     },
     {
       "epgid": "北京卫视4K",
@@ -6736,6 +7121,11 @@
       "name": "千阳,"
     },
     {
+      "epgid": "千阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/千阳综合.png",
+      "name": "千阳综合,"
+    },
+    {
       "epgid": "午夜剧场",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/午夜剧场.png",
       "name": "午夜剧场,"
@@ -6764,6 +7154,11 @@
       "epgid": "华安",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华安.png",
       "name": "华安,"
+    },
+    {
+      "epgid": "华州综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华州综合.png",
+      "name": "华州综合,"
     },
     {
       "epgid": "华数4K",
@@ -7016,6 +7411,11 @@
       "name": "华阴,"
     },
     {
+      "epgid": "华阴综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华阴综合.png",
+      "name": "华阴综合,"
+    },
+    {
       "epgid": "南京",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南京.png",
       "name": "南京,"
@@ -7036,6 +7436,31 @@
       "name": "南京娱乐,"
     },
     {
+      "epgid": "南京少儿",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南京少儿.png",
+      "name": "南京少儿,"
+    },
+    {
+      "epgid": "南京影视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南京影视.png",
+      "name": "南京影视,"
+    },
+    {
+      "epgid": "南京教科",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南京教科.png",
+      "name": "南京教科,"
+    },
+    {
+      "epgid": "南京新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南京新闻综合.png",
+      "name": "南京新闻综合,南京新闻"
+    },
+    {
+      "epgid": "南京生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南京生活.png",
+      "name": "南京生活,"
+    },
+    {
       "epgid": "南国都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南国都市.png",
       "name": "南国都市,"
@@ -7044,6 +7469,11 @@
       "epgid": "南宁公共",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南宁公共.png",
       "name": "南宁公共,"
+    },
+    {
+      "epgid": "南宁影视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南宁影视.png",
+      "name": "南宁影视,"
     },
     {
       "epgid": "南宁影视娱乐",
@@ -7061,6 +7491,16 @@
       "name": "南宁新闻综合,"
     },
     {
+      "epgid": "南宁老友",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南宁老友.png",
+      "name": "南宁老友,"
+    },
+    {
+      "epgid": "南宁都市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南宁都市.png",
+      "name": "南宁都市,"
+    },
+    {
       "epgid": "南平",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南平.png",
       "name": "南平,"
@@ -7074,6 +7514,11 @@
       "epgid": "南平新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南平新闻.png",
       "name": "南平新闻,"
+    },
+    {
+      "epgid": "南平综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南平综合.png",
+      "name": "南平综合,"
     },
     {
       "epgid": "南方卫视",
@@ -7109,6 +7554,31 @@
       "epgid": "南昌都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南昌都市.png",
       "name": "南昌都市,"
+    },
+    {
+      "epgid": "南通公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南通公共.png",
+      "name": "南通公共,"
+    },
+    {
+      "epgid": "南通教育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南通教育.png",
+      "name": "南通教育,"
+    },
+    {
+      "epgid": "南通新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南通新闻综合.png",
+      "name": "南通新闻综合,"
+    },
+    {
+      "epgid": "南通社教",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南通社教.png",
+      "name": "南通社教,南通都市生活"
+    },
+    {
+      "epgid": "南郑综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/南郑综合.png",
+      "name": "南郑综合,"
     },
     {
       "epgid": "南靖",
@@ -7198,7 +7668,7 @@
     {
       "epgid": "卡酷少儿",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/卡酷少儿.png",
-      "name": "卡酷少儿,67.北京卡酷少儿-1080P,BTV卡酷少儿,KAKU少儿,北京卡酷少儿,北京卡酷少儿F,北京少儿,卡酷动画"
+      "name": "卡酷少儿,67.北京卡酷少儿-1080P,BRTVKAKU少儿,BTV卡酷少儿,KAKU少儿,北京卡酷少儿,北京卡酷少儿F,北京少儿,卡酷动画"
     },
     {
       "epgid": "卫生健康",
@@ -7276,6 +7746,11 @@
       "name": "厦门1,"
     },
     {
+      "epgid": "厦门1套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/厦门1套.png",
+      "name": "厦门1套,"
+    },
+    {
       "epgid": "厦门2",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/厦门2.png",
       "name": "厦门2,"
@@ -7326,6 +7801,21 @@
       "name": "厦门生活,"
     },
     {
+      "epgid": "厦门电视台1",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/厦门电视台1.png",
+      "name": "厦门电视台1,"
+    },
+    {
+      "epgid": "厦门电视台2",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/厦门电视台2.png",
+      "name": "厦门电视台2,"
+    },
+    {
+      "epgid": "厦门电视台3",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/厦门电视台3.png",
+      "name": "厦门电视台3,"
+    },
+    {
       "epgid": "厦门移动",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/厦门移动.png",
       "name": "厦门移动,"
@@ -7341,6 +7831,11 @@
       "name": "双子卫视,"
     },
     {
+      "epgid": "双鸭山综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/双鸭山综合.png",
+      "name": "双鸭山综合,"
+    },
+    {
       "epgid": "发现之旅",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/发现之旅.png",
       "name": "发现之旅,中央新影-发现之旅"
@@ -7354,6 +7849,11 @@
       "epgid": "古装剧场",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/古装剧场.png",
       "name": "古装剧场,IPTV古装剧场"
+    },
+    {
+      "epgid": "台州新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/台州新闻综合.png",
+      "name": "台州新闻综合,"
     },
     {
       "epgid": "台湾戏剧",
@@ -7373,7 +7873,7 @@
     {
       "epgid": "台视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/台视.png",
-      "name": "台视,008台視,[TW]台视,ZZZZ,台視"
+      "name": "台视,008台視,[TW]台视,ZZZZ,台視,台視TTV"
     },
     {
       "epgid": "台视新闻",
@@ -7389,6 +7889,11 @@
       "epgid": "台视财经",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/台视财经.png",
       "name": "台视财经,"
+    },
+    {
+      "epgid": "合阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/合阳综合.png",
+      "name": "合阳综合,"
     },
     {
       "epgid": "吉林乡村",
@@ -7441,9 +7946,19 @@
       "name": "同安,"
     },
     {
+      "epgid": "吴堡综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/吴堡综合.png",
+      "name": "吴堡综合,"
+    },
+    {
       "epgid": "吴江新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/吴江新闻.png",
       "name": "吴江新闻,"
+    },
+    {
+      "epgid": "吴起综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/吴起综合.png",
+      "name": "吴起综合,"
     },
     {
       "epgid": "周宁",
@@ -7501,14 +8016,49 @@
       "name": "咪咕,"
     },
     {
+      "epgid": "咪咕24小时体育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕24小时体育.png",
+      "name": "咪咕24小时体育,咪咕体育"
+    },
+    {
+      "epgid": "咪咕4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕4K.png",
+      "name": "咪咕4K,"
+    },
+    {
+      "epgid": "咪咕乒乓球",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕乒乓球.png",
+      "name": "咪咕乒乓球,"
+    },
+    {
       "epgid": "咪咕体育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕体育.png",
       "name": "咪咕体育,"
     },
     {
+      "epgid": "咪咕全民热练",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕全民热练.png",
+      "name": "咪咕全民热练,"
+    },
+    {
+      "epgid": "咪咕台球",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕台球.png",
+      "name": "咪咕台球,"
+    },
+    {
+      "epgid": "咪咕综合体育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕综合体育.png",
+      "name": "咪咕综合体育,"
+    },
+    {
       "epgid": "咪咕视频",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕视频.png",
       "name": "咪咕视频,"
+    },
+    {
+      "epgid": "咪咕足球",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咪咕足球.png",
+      "name": "咪咕足球,咪咕精彩足球"
     },
     {
       "epgid": "咪咕音乐",
@@ -7524,6 +8074,11 @@
       "epgid": "咸阳教育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咸阳教育.png",
       "name": "咸阳教育,"
+    },
+    {
+      "epgid": "咸阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/咸阳综合.png",
+      "name": "咸阳综合,"
     },
     {
       "epgid": "哈哈炫动",
@@ -7556,6 +8111,16 @@
       "name": "哈尔滨生活,"
     },
     {
+      "epgid": "哈尔滨综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/哈尔滨综合.png",
+      "name": "哈尔滨综合,"
+    },
+    {
+      "epgid": "哈尔滨资讯",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/哈尔滨资讯.png",
+      "name": "哈尔滨资讯,"
+    },
+    {
       "epgid": "哈尔滨都市资讯",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/哈尔滨都市资讯.png",
       "name": "哈尔滨都市资讯,"
@@ -7569,6 +8134,11 @@
       "epgid": "哈语综艺",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/哈语综艺.png",
       "name": "哈语综艺,"
+    },
+    {
+      "epgid": "响水综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/响水综合.png",
+      "name": "响水综合,"
     },
     {
       "epgid": "哒啵电竞",
@@ -7586,9 +8156,29 @@
       "name": "唯心电视,"
     },
     {
+      "epgid": "商南综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/商南综合.png",
+      "name": "商南综合,"
+    },
+    {
       "epgid": "商洛",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/商洛.png",
       "name": "商洛,"
+    },
+    {
+      "epgid": "商洛公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/商洛公共.png",
+      "name": "商洛公共,"
+    },
+    {
+      "epgid": "商洛综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/商洛综合.png",
+      "name": "商洛综合,"
+    },
+    {
+      "epgid": "商郑综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/商郑综合.png",
+      "name": "商郑综合,"
     },
     {
       "epgid": "喀秋莎",
@@ -7619,6 +8209,11 @@
       "epgid": "嘉兴公共",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嘉兴公共.png",
       "name": "嘉兴公共,"
+    },
+    {
+      "epgid": "嘉善新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嘉善新闻综合.png",
+      "name": "嘉善新闻综合,"
     },
     {
       "epgid": "嘉祥新闻",
@@ -7708,7 +8303,12 @@
     {
       "epgid": "四川卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川卫视.png",
-      "name": "四川卫视,46.四川卫视-1080P,SCTV1四川卫视,四川卫视F,四川卫视HD,四川电视台"
+      "name": "四川卫视,46.四川卫视-1080P,SCTV,SCTV1四川卫视,四川卫视4K,四川卫视F,四川卫视HD,四川电视台"
+    },
+    {
+      "epgid": "四川卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川卫视4K.png",
+      "name": "四川卫视4K,"
     },
     {
       "epgid": "四川叙州",
@@ -7848,7 +8448,7 @@
     {
       "epgid": "四川影视文艺",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川影视文艺.png",
-      "name": "四川影视文艺,"
+      "name": "四川影视文艺,SCTV-5"
     },
     {
       "epgid": "四川德阳",
@@ -7873,7 +8473,7 @@
     {
       "epgid": "四川文化旅游",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川文化旅游.png",
-      "name": "四川文化旅游,"
+      "name": "四川文化旅游,SCTV-3"
     },
     {
       "epgid": "四川新津",
@@ -7888,7 +8488,7 @@
     {
       "epgid": "四川新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川新闻.png",
-      "name": "四川新闻,"
+      "name": "四川新闻,SCTV-4"
     },
     {
       "epgid": "四川旌阳",
@@ -7998,7 +8598,7 @@
     {
       "epgid": "四川经济",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/四川经济.png",
-      "name": "四川经济,"
+      "name": "四川经济,SCTV-2,四川經濟-SCTV-02-HD"
     },
     {
       "epgid": "四川绵阳",
@@ -8201,6 +8801,11 @@
       "name": "城固,"
     },
     {
+      "epgid": "城固综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/城固综合.png",
+      "name": "城固综合,"
+    },
+    {
       "epgid": "增城",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/增城.png",
       "name": "增城,"
@@ -8214,11 +8819,6 @@
       "epgid": "壹电影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/壹电影.png",
       "name": "壹电影,"
-    },
-    {
-      "epgid": "壹电视新闻",
-      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/壹电视新闻.png",
-      "name": "壹电视新闻,"
     },
     {
       "epgid": "壹电视电影",
@@ -8251,9 +8851,44 @@
       "name": "外汇理财,"
     },
     {
+      "epgid": "多彩文体4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/多彩文体4K.png",
+      "name": "多彩文体4K,"
+    },
+    {
+      "epgid": "大丰公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大丰公共.png",
+      "name": "大丰公共,"
+    },
+    {
+      "epgid": "大丰新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大丰新闻.png",
+      "name": "大丰新闻,"
+    },
+    {
+      "epgid": "大庆公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大庆公共.png",
+      "name": "大庆公共,"
+    },
+    {
+      "epgid": "大庆教育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大庆教育.png",
+      "name": "大庆教育,"
+    },
+    {
+      "epgid": "大庆新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大庆新闻综合.png",
+      "name": "大庆新闻综合,"
+    },
+    {
+      "epgid": "大庆综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大庆综合.png",
+      "name": "大庆综合,"
+    },
+    {
       "epgid": "大湾区卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大湾区卫视.png",
-      "name": "大湾区卫视,"
+      "name": "大湾区卫视,大湾区卫视高清"
     },
     {
       "epgid": "大爱",
@@ -8291,6 +8926,16 @@
       "name": "大爱电视,"
     },
     {
+      "epgid": "大理文化旅游",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大理文化旅游.png",
+      "name": "大理文化旅游,"
+    },
+    {
+      "epgid": "大理新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大理新闻综合.png",
+      "name": "大理新闻综合,"
+    },
+    {
       "epgid": "大立",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大立.png",
       "name": "大立,"
@@ -8304,6 +8949,11 @@
       "epgid": "大美贵州",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大美贵州.png",
       "name": "大美贵州,"
+    },
+    {
+      "epgid": "大荔综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大荔综合.png",
+      "name": "大荔综合,"
     },
     {
       "epgid": "大连公共",
@@ -8351,6 +9001,11 @@
       "name": "天元围棋,"
     },
     {
+      "epgid": "天台和合频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天台和合频道.png",
+      "name": "天台和合频道,"
+    },
+    {
       "epgid": "天天",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天天.png",
       "name": "天天,"
@@ -8361,6 +9016,11 @@
       "name": "天天电视,"
     },
     {
+      "epgid": "天才冲冲冲",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天才冲冲冲.png",
+      "name": "天才冲冲冲,"
+    },
+    {
       "epgid": "天映",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天映.png",
       "name": "天映,"
@@ -8368,7 +9028,7 @@
     {
       "epgid": "天映经典",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天映经典.png",
-      "name": "天映经典,205天映經典,CELESTIALCLASSICMOVIES,[TW]天映经典MOVIE"
+      "name": "天映经典,205天映經典,CELESTIALCLASSICMOVIES,[TW]天映经典MOVIE,天映經典(1080)"
     },
     {
       "epgid": "天津IPTV",
@@ -8441,6 +9101,11 @@
       "name": "太白,"
     },
     {
+      "epgid": "太白综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/太白综合.png",
+      "name": "太白综合,"
+    },
+    {
       "epgid": "央广健康",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央广健康.png",
       "name": "央广健康,"
@@ -8486,6 +9151,11 @@
       "name": "奇妙电视,"
     },
     {
+      "epgid": "奥特曼",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/奥特曼.png",
+      "name": "奥特曼,"
+    },
+    {
       "epgid": "女性时尚",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/女性时尚.png",
       "name": "女性时尚,CCTV女性时尚,CCTV-女性时尚,CCTV-女性时尚F,CCTV-女性时尚IPV6,CCTV女生时尚,央视时尚,女型时尚,女姓时尚,女生时尚"
@@ -8521,6 +9191,11 @@
       "name": "始兴,"
     },
     {
+      "epgid": "姜堰综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/姜堰综合.png",
+      "name": "姜堰综合,"
+    },
+    {
       "epgid": "威达超舜",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/威达超舜.png",
       "name": "威达超舜,"
@@ -8534,6 +9209,16 @@
       "epgid": "子洲",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/子洲.png",
       "name": "子洲,"
+    },
+    {
+      "epgid": "子洲综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/子洲综合.png",
+      "name": "子洲综合,"
+    },
+    {
+      "epgid": "子长综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/子长综合.png",
+      "name": "子长综合,"
     },
     {
       "epgid": "宁化",
@@ -8566,6 +9251,11 @@
       "name": "宁夏经济,"
     },
     {
+      "epgid": "宁强综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁强综合.png",
+      "name": "宁强综合,"
+    },
+    {
       "epgid": "宁德",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁德.png",
       "name": "宁德,"
@@ -8579,6 +9269,11 @@
       "epgid": "宁德新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁德新闻.png",
       "name": "宁德新闻,"
+    },
+    {
+      "epgid": "宁德综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁德综合.png",
+      "name": "宁德综合,"
     },
     {
       "epgid": "宁波影视剧",
@@ -8601,9 +9296,24 @@
       "name": "宁波都市文体,"
     },
     {
+      "epgid": "宁海新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁海新闻综合.png",
+      "name": "宁海新闻综合,"
+    },
+    {
       "epgid": "宁陕",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁陕.png",
       "name": "宁陕,"
+    },
+    {
+      "epgid": "宁陕综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宁陕综合.png",
+      "name": "宁陕综合,"
+    },
+    {
+      "epgid": "安吉新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安吉新闻综合.png",
+      "name": "安吉新闻综合,"
     },
     {
       "epgid": "安多卫视",
@@ -8614,6 +9324,11 @@
       "epgid": "安康",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安康.png",
       "name": "安康,"
+    },
+    {
+      "epgid": "安康综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安康综合.png",
+      "name": "安康综合,"
     },
     {
       "epgid": "安徽",
@@ -8676,9 +9391,44 @@
       "name": "安徽综艺体育,安徽体育,安徽综艺"
     },
     {
+      "epgid": "安顺公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安顺公共.png",
+      "name": "安顺公共,"
+    },
+    {
+      "epgid": "安顺新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安顺新闻综合.png",
+      "name": "安顺新闻综合,"
+    },
+    {
       "epgid": "安顺综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安顺综合.png",
       "name": "安顺综合,"
+    },
+    {
+      "epgid": "定边综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/定边综合.png",
+      "name": "定边综合,"
+    },
+    {
+      "epgid": "宜兴新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宜兴新闻.png",
+      "name": "宜兴新闻,"
+    },
+    {
+      "epgid": "宜兴紫砂",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宜兴紫砂.png",
+      "name": "宜兴紫砂,"
+    },
+    {
+      "epgid": "宜君综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宜君综合.png",
+      "name": "宜君综合,"
+    },
+    {
+      "epgid": "宜川综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宜川综合.png",
+      "name": "宜川综合,"
     },
     {
       "epgid": "宜昌综合",
@@ -8691,6 +9441,16 @@
       "name": "宜春,"
     },
     {
+      "epgid": "宝应新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宝应新闻综合.png",
+      "name": "宝应新闻综合,"
+    },
+    {
+      "epgid": "宝应生活资讯",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宝应生活资讯.png",
+      "name": "宝应生活资讯,"
+    },
+    {
       "epgid": "宝鸡公共",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宝鸡公共.png",
       "name": "宝鸡公共,"
@@ -8699,6 +9459,11 @@
       "epgid": "宝鸡综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宝鸡综合.png",
       "name": "宝鸡综合,"
+    },
+    {
+      "epgid": "宠物汇",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宠物汇.png",
+      "name": "宠物汇,"
     },
     {
       "epgid": "客家",
@@ -8741,6 +9506,36 @@
       "name": "家有购物,"
     },
     {
+      "epgid": "宿豫综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宿豫综合.png",
+      "name": "宿豫综合,"
+    },
+    {
+      "epgid": "宿迁公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宿迁公共.png",
+      "name": "宿迁公共,"
+    },
+    {
+      "epgid": "宿迁新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宿迁新闻综合.png",
+      "name": "宿迁新闻综合,"
+    },
+    {
+      "epgid": "宿迁综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/宿迁综合.png",
+      "name": "宿迁综合,"
+    },
+    {
+      "epgid": "富县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/富县综合.png",
+      "name": "富县综合,"
+    },
+    {
+      "epgid": "富平综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/富平综合.png",
+      "name": "富平综合,"
+    },
+    {
       "epgid": "富立",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/富立.png",
       "name": "富立,"
@@ -8779,6 +9574,16 @@
       "epgid": "寿宁",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/寿宁.png",
       "name": "寿宁,"
+    },
+    {
+      "epgid": "小猪佩奇",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/小猪佩奇.png",
+      "name": "小猪佩奇,"
+    },
+    {
+      "epgid": "小电视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/小电视.png",
+      "name": "小电视,"
     },
     {
       "epgid": "小说改编",
@@ -8828,7 +9633,12 @@
     {
       "epgid": "山东卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东卫视.png",
-      "name": "山东卫视,44.山东卫视-1080P,⚡️山东卫视,山东卫视F,山东卫视HD,山东卫视(高清),山东卫视高清),山东电视台"
+      "name": "山东卫视,44.山东卫视-1080P,⚡️山东卫视,山东卫视4K,山东卫视F,山东卫视HD,山东卫视高清,山东卫视(高清),山东卫视高清),山东电视台"
+    },
+    {
+      "epgid": "山东卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东卫视4K.png",
+      "name": "山东卫视4K,"
     },
     {
       "epgid": "山东少儿",
@@ -8843,17 +9653,17 @@
     {
       "epgid": "山东教育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东教育.png",
-      "name": "山东教育,"
+      "name": "山东教育,山东😊教育,山東教育衛視-HD"
     },
     {
       "epgid": "山东教育卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东教育卫视.png",
-      "name": "山东教育卫视,62.山东教育电视台-576P,山东教育高清"
+      "name": "山东教育卫视,62.山东教育电视台-576P,山东教育,山东教育高清"
     },
     {
       "epgid": "山东文旅",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东文旅.png",
-      "name": "山东文旅,"
+      "name": "山东文旅,山东😊文旅"
     },
     {
       "epgid": "山东新闻",
@@ -8873,7 +9683,7 @@
     {
       "epgid": "山东齐鲁",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东齐鲁.png",
-      "name": "山东齐鲁,山东齐鲁频道,山东齐鲁高清,⚡️齐鲁,齐鲁频道高清"
+      "name": "山东齐鲁,山东😊齐鲁,山东齐鲁频道,山东齐鲁高清,⚡️齐鲁,齐鲁频道高清"
     },
     {
       "epgid": "山西公共",
@@ -8883,7 +9693,7 @@
     {
       "epgid": "山西卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西卫视.png",
-      "name": "山西卫视,51.山西卫视-576P,山西卫视标清,山西电视台"
+      "name": "山西卫视,51.山西卫视-576P,山西卫视SD,山西卫视标清,山西电视台"
     },
     {
       "epgid": "山西影视",
@@ -8931,9 +9741,19 @@
       "name": "岐山,"
     },
     {
+      "epgid": "岐山综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/岐山综合.png",
+      "name": "岐山综合,"
+    },
+    {
       "epgid": "岚皋",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/岚皋.png",
       "name": "岚皋,"
+    },
+    {
+      "epgid": "岚皋综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/岚皋综合.png",
+      "name": "岚皋综合,"
     },
     {
       "epgid": "岭南戏曲",
@@ -8959,6 +9779,21 @@
       "epgid": "峨眉电影4K",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/峨眉电影4K.png",
       "name": "峨眉电影4K,"
+    },
+    {
+      "epgid": "崇川TV",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/崇川TV.png",
+      "name": "崇川TV,"
+    },
+    {
+      "epgid": "嵊州新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嵊州新闻综合.png",
+      "name": "嵊州新闻综合,"
+    },
+    {
+      "epgid": "巅峰体育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/巅峰体育.png",
+      "name": "巅峰体育,"
     },
     {
       "epgid": "巴中公共",
@@ -8996,6 +9831,51 @@
       "name": "希望电视,"
     },
     {
+      "epgid": "常山新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常山新闻综合.png",
+      "name": "常山新闻综合,"
+    },
+    {
+      "epgid": "常州公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常州公共.png",
+      "name": "常州公共,"
+    },
+    {
+      "epgid": "常州新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常州新闻.png",
+      "name": "常州新闻,常州新闻综合"
+    },
+    {
+      "epgid": "常州生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常州生活.png",
+      "name": "常州生活,"
+    },
+    {
+      "epgid": "常州都市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常州都市.png",
+      "name": "常州都市,"
+    },
+    {
+      "epgid": "常熟民生",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常熟民生.png",
+      "name": "常熟民生,"
+    },
+    {
+      "epgid": "常熟经济",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常熟经济.png",
+      "name": "常熟经济,"
+    },
+    {
+      "epgid": "常熟综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/常熟综合.png",
+      "name": "常熟综合,"
+    },
+    {
+      "epgid": "平利综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平利综合.png",
+      "name": "平利综合,"
+    },
+    {
       "epgid": "平和",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平和.png",
       "name": "平和,"
@@ -9006,9 +9886,19 @@
       "name": "平昌综合,"
     },
     {
+      "epgid": "平湖新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平湖新闻综合.png",
+      "name": "平湖新闻综合,"
+    },
+    {
       "epgid": "平潭",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平潭.png",
       "name": "平潭,"
+    },
+    {
+      "epgid": "平潭综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/平潭综合.png",
+      "name": "平潭综合,"
     },
     {
       "epgid": "平远",
@@ -9083,7 +9973,12 @@
     {
       "epgid": "广东卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png",
-      "name": "广东卫视,45.广东卫视-1080P,广东卫视F,广东卫视HD,广东卫视高清,广东电视台"
+      "name": "广东卫视,45.广东卫视-1080P,广东卫视4K,广东卫视F,广东卫视HD,广东卫视高清,广东电视台"
+    },
+    {
+      "epgid": "广东卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视4K.png",
+      "name": "广东卫视4K,"
     },
     {
       "epgid": "广东卫视NAME版",
@@ -9256,6 +10151,11 @@
       "name": "府谷,"
     },
     {
+      "epgid": "府谷综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/府谷综合.png",
+      "name": "府谷综合,"
+    },
+    {
       "epgid": "康巴卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/康巴卫视.png",
       "name": "康巴卫视,SCTV11康巴卫视,四川康巴卫视,康巴藏语综合"
@@ -9276,9 +10176,24 @@
       "name": "延安,"
     },
     {
+      "epgid": "延安综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/延安综合.png",
+      "name": "延安综合,"
+    },
+    {
+      "epgid": "延川综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/延川综合.png",
+      "name": "延川综合,"
+    },
+    {
       "epgid": "延边卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/延边卫视.png",
       "name": "延边卫视,吉林延边卫视"
+    },
+    {
+      "epgid": "延长综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/延长综合.png",
+      "name": "延长综合,"
     },
     {
       "epgid": "弈坛春秋",
@@ -9316,6 +10231,11 @@
       "name": "彬州,"
     },
     {
+      "epgid": "彬州综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/彬州综合.png",
+      "name": "彬州综合,"
+    },
+    {
       "epgid": "彭博财经",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/彭博财经.png",
       "name": "彭博财经,"
@@ -9341,6 +10261,36 @@
       "name": "影迷纪实,"
     },
     {
+      "epgid": "徐州公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/徐州公共.png",
+      "name": "徐州公共,"
+    },
+    {
+      "epgid": "徐州文艺影视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/徐州文艺影视.png",
+      "name": "徐州文艺影视,"
+    },
+    {
+      "epgid": "徐州新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/徐州新闻综合.png",
+      "name": "徐州新闻综合,徐州-1"
+    },
+    {
+      "epgid": "徐州经济生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/徐州经济生活.png",
+      "name": "徐州经济生活,"
+    },
+    {
+      "epgid": "德宏文旅",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/德宏文旅.png",
+      "name": "德宏文旅,"
+    },
+    {
+      "epgid": "德宏综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/德宏综合.png",
+      "name": "德宏综合,"
+    },
+    {
       "epgid": "德阳公共",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/德阳公共.png",
       "name": "德阳公共,"
@@ -9349,6 +10299,11 @@
       "epgid": "德阳新闻综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/德阳新闻综合.png",
       "name": "德阳新闻综合,"
+    },
+    {
+      "epgid": "志丹综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/志丹综合.png",
+      "name": "志丹综合,"
     },
     {
       "epgid": "快乐垂钓",
@@ -9369,6 +10324,11 @@
       "epgid": "怀集",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/怀集.png",
       "name": "怀集,"
+    },
+    {
+      "epgid": "思南综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/思南综合.png",
+      "name": "思南综合,"
     },
     {
       "epgid": "恩阳新闻",
@@ -9476,6 +10436,11 @@
       "name": "成都高新,"
     },
     {
+      "epgid": "成铁电视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/成铁电视.png",
+      "name": "成铁电视,"
+    },
+    {
       "epgid": "我的欧洲电影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/我的欧洲电影.png",
       "name": "我的欧洲电影,"
@@ -9491,14 +10456,49 @@
       "name": "户外旅游,"
     },
     {
+      "epgid": "扬中新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/扬中新闻.png",
+      "name": "扬中新闻,"
+    },
+    {
+      "epgid": "扬州城市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/扬州城市.png",
+      "name": "扬州城市,"
+    },
+    {
+      "epgid": "扬州教育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/扬州教育.png",
+      "name": "扬州教育,"
+    },
+    {
+      "epgid": "扬州新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/扬州新闻.png",
+      "name": "扬州新闻,"
+    },
+    {
+      "epgid": "扬州生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/扬州生活.png",
+      "name": "扬州生活,"
+    },
+    {
       "epgid": "扶风",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/扶风.png",
       "name": "扶风,"
     },
     {
+      "epgid": "扶风综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/扶风综合.png",
+      "name": "扶风综合,"
+    },
+    {
       "epgid": "抚州",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/抚州.png",
       "name": "抚州,"
+    },
+    {
+      "epgid": "抚松综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/抚松综合.png",
+      "name": "抚松综合,"
     },
     {
       "epgid": "抚顺",
@@ -9576,9 +10576,19 @@
       "name": "文化精品,CCTV央视文化精品,CCTV-文化精品F,CCTV-文化精品IPV6"
     },
     {
+      "epgid": "文山公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/文山公共.png",
+      "name": "文山公共,"
+    },
+    {
       "epgid": "文山新闻综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/文山新闻综合.png",
       "name": "文山新闻综合,"
+    },
+    {
+      "epgid": "文成综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/文成综合.png",
+      "name": "文成综合,"
     },
     {
       "epgid": "文物宝库",
@@ -9654,6 +10664,26 @@
       "epgid": "新娱乐",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新娱乐.png",
       "name": "新娱乐,"
+    },
+    {
+      "epgid": "新昌新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新昌新闻综合.png",
+      "name": "新昌新闻综合,"
+    },
+    {
+      "epgid": "新昌生活频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新昌生活频道.png",
+      "name": "新昌生活频道,"
+    },
+    {
+      "epgid": "新沂新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新沂新闻综合.png",
+      "name": "新沂新闻综合,"
+    },
+    {
+      "epgid": "新沂生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新沂生活.png",
+      "name": "新沂生活,"
     },
     {
       "epgid": "新片院",
@@ -9733,7 +10763,7 @@
     {
       "epgid": "无线新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/无线新闻.png",
-      "name": "无线新闻,TVBNEWSCHANNEL.HK,TVB新闻,TVB 无线新闻台,TVB無綫新聞,无线新闻台.720,無綫新聞1,無綫新聞台,無線新聞1"
+      "name": "无线新闻,TVBNEWSCHANNEL.HK,TVBNEWS-HD,TVBNEWS-SD,TVB新闻,TVB 无线新闻台,TVB無綫新聞,无线新闻台,无线新闻台.720,無綫新聞1,無綫新聞台,無線新聞1"
     },
     {
       "epgid": "无线日剧",
@@ -9776,6 +10806,11 @@
       "name": "无线韩剧,"
     },
     {
+      "epgid": "无锡新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/无锡新闻综合.png",
+      "name": "无锡新闻综合,"
+    },
+    {
       "epgid": "早期教育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/早期教育.png",
       "name": "早期教育,CETV早期教育"
@@ -9786,9 +10821,19 @@
       "name": "旬邑,"
     },
     {
+      "epgid": "旬邑综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/旬邑综合.png",
+      "name": "旬邑综合,"
+    },
+    {
       "epgid": "旬阳",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/旬阳.png",
       "name": "旬阳,"
+    },
+    {
+      "epgid": "旬阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/旬阳综合.png",
+      "name": "旬阳综合,"
     },
     {
       "epgid": "时代出行",
@@ -9826,6 +10871,11 @@
       "name": "昆明影视综艺,"
     },
     {
+      "epgid": "昆明教育频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/昆明教育频道.png",
+      "name": "昆明教育频道,"
+    },
+    {
       "epgid": "昆明新闻综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/昆明新闻综合.png",
       "name": "昆明新闻综合,"
@@ -9844,6 +10894,11 @@
       "epgid": "昆明经济生活",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/昆明经济生活.png",
       "name": "昆明经济生活,"
+    },
+    {
+      "epgid": "明星大片",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/明星大片.png",
+      "name": "明星大片,"
     },
     {
       "epgid": "明溪",
@@ -9891,9 +10946,34 @@
       "name": "昭化综合,"
     },
     {
+      "epgid": "晋中公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/晋中公共.png",
+      "name": "晋中公共,"
+    },
+    {
+      "epgid": "晋中综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/晋中综合.png",
+      "name": "晋中综合,"
+    },
+    {
+      "epgid": "普洱一台",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/普洱一台.png",
+      "name": "普洱一台,"
+    },
+    {
       "epgid": "普陀",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/普陀.png",
       "name": "普陀,"
+    },
+    {
+      "epgid": "景宁新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/景宁新闻综合.png",
+      "name": "景宁新闻综合,"
+    },
+    {
+      "epgid": "景洪台",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/景洪台.png",
+      "name": "景洪台,"
     },
     {
       "epgid": "晴天动画",
@@ -9996,6 +11076,11 @@
       "name": "本溪,"
     },
     {
+      "epgid": "杨凌综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/杨凌综合.png",
+      "name": "杨凌综合,"
+    },
+    {
       "epgid": "杭州导视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/杭州导视.png",
       "name": "杭州导视,"
@@ -10008,7 +11093,7 @@
     {
       "epgid": "杭州影视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/杭州影视.png",
-      "name": "杭州影视,杭州4,杭州影,杭州影视高清"
+      "name": "杭州影视,杭州4,杭州4影视,杭州影,杭州影视高清"
     },
     {
       "epgid": "杭州明珠",
@@ -10018,7 +11103,12 @@
     {
       "epgid": "杭州生活",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/杭州生活.png",
-      "name": "杭州生活,杭州生活高清"
+      "name": "杭州生活,杭州3生活,杭州生活高清"
+    },
+    {
+      "epgid": "杭州电视台",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/杭州电视台.png",
+      "name": "杭州电视台,"
     },
     {
       "epgid": "杭州移动",
@@ -10028,12 +11118,12 @@
     {
       "epgid": "杭州综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/杭州综合.png",
-      "name": "杭州综合,杭州综合高清"
+      "name": "杭州综合,杭州1综合,杭州综合高清"
     },
     {
       "epgid": "杭州西湖明珠",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/杭州西湖明珠.png",
-      "name": "杭州西湖明珠,杭州明珠,西湖明珠高清"
+      "name": "杭州西湖明珠,杭州2明珠,杭州明珠,西湖明珠高清"
     },
     {
       "epgid": "杭州青少体育",
@@ -10066,6 +11156,11 @@
       "name": "松视3,"
     },
     {
+      "epgid": "松阳综合频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/松阳综合频道.png",
+      "name": "松阳综合频道,"
+    },
+    {
       "epgid": "极速汽车",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/极速汽车.png",
       "name": "极速汽车,"
@@ -10074,6 +11169,26 @@
       "epgid": "柘荣",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/柘荣.png",
       "name": "柘荣,"
+    },
+    {
+      "epgid": "柞水综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/柞水综合.png",
+      "name": "柞水综合,"
+    },
+    {
+      "epgid": "柯桥新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/柯桥新闻综合.png",
+      "name": "柯桥新闻综合,"
+    },
+    {
+      "epgid": "桐庐新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/桐庐新闻综合.png",
+      "name": "桐庐新闻综合,"
+    },
+    {
+      "epgid": "桐梓综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/桐梓综合.png",
+      "name": "桐梓综合,"
     },
     {
       "epgid": "梅县",
@@ -10126,14 +11241,44 @@
       "name": "梨园,河南梨园频道"
     },
     {
+      "epgid": "梨树新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/梨树新闻.png",
+      "name": "梨树新闻,"
+    },
+    {
+      "epgid": "楚雄新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/楚雄新闻.png",
+      "name": "楚雄新闻,"
+    },
+    {
       "epgid": "榆林",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/榆林.png",
       "name": "榆林,"
     },
     {
+      "epgid": "榆林综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/榆林综合.png",
+      "name": "榆林综合,"
+    },
+    {
+      "epgid": "榆阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/榆阳综合.png",
+      "name": "榆阳综合,"
+    },
+    {
       "epgid": "横山",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/横山.png",
       "name": "横山,"
+    },
+    {
+      "epgid": "横山综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/横山综合.png",
+      "name": "横山综合,"
+    },
+    {
+      "epgid": "欢乐剧场",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢乐剧场.png",
+      "name": "欢乐剧场,"
     },
     {
       "epgid": "欢笑剧场",
@@ -10179,6 +11324,16 @@
       "epgid": "正德电视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/正德电视.png",
       "name": "正德电视,"
+    },
+    {
+      "epgid": "武义新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/武义新闻综合.png",
+      "name": "武义新闻综合,"
+    },
+    {
+      "epgid": "武功综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/武功综合.png",
+      "name": "武功综合,"
     },
     {
       "epgid": "武夷山",
@@ -10251,6 +11406,16 @@
       "name": "每日影院,CBN每日影院"
     },
     {
+      "epgid": "毕节影视文艺",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/毕节影视文艺.png",
+      "name": "毕节影视文艺,"
+    },
+    {
+      "epgid": "毕节新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/毕节新闻综合.png",
+      "name": "毕节新闻综合,"
+    },
+    {
       "epgid": "民视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/民视.png",
       "name": "民视,006民視,006民视,66666,ABC,LL,台湾民视,民視,民视HDLINE1,民视(备:1)"
@@ -10301,6 +11466,21 @@
       "name": "永定,"
     },
     {
+      "epgid": "永寿综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/永寿综合.png",
+      "name": "永寿综合,"
+    },
+    {
+      "epgid": "永康华溪频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/永康华溪频道.png",
+      "name": "永康华溪频道,"
+    },
+    {
+      "epgid": "永康新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/永康新闻综合.png",
+      "name": "永康新闻综合,"
+    },
+    {
       "epgid": "永春",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/永春.png",
       "name": "永春,"
@@ -10346,6 +11526,21 @@
       "name": "汉中,"
     },
     {
+      "epgid": "汉中公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汉中公共.png",
+      "name": "汉中公共,"
+    },
+    {
+      "epgid": "汉中教育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汉中教育.png",
+      "name": "汉中教育,"
+    },
+    {
+      "epgid": "汉中综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汉中综合.png",
+      "name": "汉中综合,"
+    },
+    {
       "epgid": "汉语体育健康",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汉语体育健康.png",
       "name": "汉语体育健康,"
@@ -10369,6 +11564,11 @@
       "epgid": "汉阴",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汉阴.png",
       "name": "汉阴,"
+    },
+    {
+      "epgid": "汉阴综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汉阴综合.png",
+      "name": "汉阴综合,"
     },
     {
       "epgid": "汕头文旅体育",
@@ -10411,6 +11611,16 @@
       "name": "汕尾综合,"
     },
     {
+      "epgid": "江宁综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江宁综合.png",
+      "name": "江宁综合,"
+    },
+    {
+      "epgid": "江山新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江山新闻综合.png",
+      "name": "江山新闻综合,"
+    },
+    {
       "epgid": "江苏",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏.png",
       "name": "江苏,"
@@ -10428,7 +11638,7 @@
     {
       "epgid": "江苏体育休闲",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏体育休闲.png",
-      "name": "江苏体育休闲,"
+      "name": "江苏体育休闲,江苏休闲体育"
     },
     {
       "epgid": "江苏公共新闻",
@@ -10448,7 +11658,12 @@
     {
       "epgid": "江苏卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏卫视.png",
-      "name": "江苏卫视,40.江苏卫视-1080P,江苏卫视F,江苏卫视HD,江苏卫视高清,江苏电视台"
+      "name": "江苏卫视,40.江苏卫视-1080P,江苏卫视-4K,江苏卫视4K,江苏卫视F,江苏卫视HD,江苏卫视高清,江苏电视台,江苏超高清"
+    },
+    {
+      "epgid": "江苏卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏卫视4K.png",
+      "name": "江苏卫视4K,"
     },
     {
       "epgid": "江苏国际",
@@ -10586,6 +11801,11 @@
       "name": "江门综合,"
     },
     {
+      "epgid": "汪清综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汪清综合.png",
+      "name": "汪清综合,"
+    },
+    {
       "epgid": "汽摩",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汽摩.png",
       "name": "汽摩,CQQMPD,重庆汽摩"
@@ -10611,6 +11831,26 @@
       "name": "沙县,"
     },
     {
+      "epgid": "沛县影视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/沛县影视.png",
+      "name": "沛县影视,"
+    },
+    {
+      "epgid": "沛县生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/沛县生活.png",
+      "name": "沛县生活,"
+    },
+    {
+      "epgid": "沛县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/沛县综合.png",
+      "name": "沛县综合,"
+    },
+    {
+      "epgid": "沭阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/沭阳综合.png",
+      "name": "沭阳综合,"
+    },
+    {
       "epgid": "河北三家佳购物",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河北三家佳购物.png",
       "name": "河北三家佳购物,"
@@ -10623,7 +11863,7 @@
     {
       "epgid": "河北农民",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河北农民.png",
-      "name": "河北农民,"
+      "name": "河北农民,河北三农"
     },
     {
       "epgid": "河北卫视",
@@ -10679,6 +11919,11 @@
       "epgid": "河南卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南卫视.png",
       "name": "河南卫视,68.河南卫视-1080P,河南卫视F,河南卫视HD,河南卫视高清,河南电视台"
+    },
+    {
+      "epgid": "河南卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南卫视4K.png",
+      "name": "河南卫视4K,"
     },
     {
       "epgid": "河南国际",
@@ -10776,6 +12021,11 @@
       "name": "泉州新闻,泉州一套"
     },
     {
+      "epgid": "泉州综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/泉州综合.png",
+      "name": "泉州综合,"
+    },
+    {
       "epgid": "泉州都市生活",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/泉州都市生活.png",
       "name": "泉州都市生活,"
@@ -10799,6 +12049,16 @@
       "epgid": "法治天地",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/法治天地.png",
       "name": "法治天地,SITV-3法治天地,SITV法治天地,法制天地"
+    },
+    {
+      "epgid": "泗阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/泗阳综合.png",
+      "name": "泗阳综合,"
+    },
+    {
+      "epgid": "泗阳资讯",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/泗阳资讯.png",
+      "name": "泗阳资讯,"
     },
     {
       "epgid": "泰宁",
@@ -10826,6 +12086,26 @@
       "name": "泰州二套,"
     },
     {
+      "epgid": "泰州新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/泰州新闻综合.png",
+      "name": "泰州新闻综合,"
+    },
+    {
+      "epgid": "洋县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洋县综合.png",
+      "name": "洋县综合,"
+    },
+    {
+      "epgid": "洛南综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛南综合.png",
+      "name": "洛南综合,"
+    },
+    {
+      "epgid": "洛川综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛川综合.png",
+      "name": "洛川综合,"
+    },
+    {
       "epgid": "洛阳文旅",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛阳文旅.png",
       "name": "洛阳文旅,"
@@ -10834,6 +12114,16 @@
       "epgid": "洛阳科教",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洛阳科教.png",
       "name": "洛阳科教,"
+    },
+    {
+      "epgid": "洪泽综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洪泽综合.png",
+      "name": "洪泽综合,"
+    },
+    {
+      "epgid": "洮南综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/洮南综合.png",
+      "name": "洮南综合,"
     },
     {
       "epgid": "济南图文",
@@ -10881,6 +12171,11 @@
       "name": "济南鲁中,"
     },
     {
+      "epgid": "浙江之江纪录",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江之江纪录.png",
+      "name": "浙江之江纪录,"
+    },
+    {
       "epgid": "浙江公共新农村",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江公共新农村.png",
       "name": "浙江公共新农村,"
@@ -10893,7 +12188,12 @@
     {
       "epgid": "浙江卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江卫视.png",
-      "name": "浙江卫视,39.浙江卫视-1080P,浙江卫视F,浙江卫视HD,浙江卫视高清,浙江电视台"
+      "name": "浙江卫视,39.浙江卫视-1080P,浙江卫视4K,浙江卫视F,浙江卫视HD,浙江卫视高清,浙江电视台,浙江衛視,浙江超高清"
+    },
+    {
+      "epgid": "浙江卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江卫视4K.png",
+      "name": "浙江卫视4K,"
     },
     {
       "epgid": "浙江国际",
@@ -11011,6 +12311,11 @@
       "name": "海南经济,"
     },
     {
+      "epgid": "海南自贸",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南自贸.png",
+      "name": "海南自贸,"
+    },
+    {
       "epgid": "海口1",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海口1.png",
       "name": "海口1,"
@@ -11024,6 +12329,16 @@
       "epgid": "海口3",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海口3.png",
       "name": "海口3,"
+    },
+    {
+      "epgid": "海宁新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海宁新闻综合.png",
+      "name": "海宁新闻综合,"
+    },
+    {
+      "epgid": "海安综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海安综合.png",
+      "name": "海安综合,"
     },
     {
       "epgid": "海峡卫视",
@@ -11086,6 +12401,31 @@
       "name": "海豚综合,"
     },
     {
+      "epgid": "淘BABY",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/淘BABY.png",
+      "name": "淘BABY,北京淘BABY"
+    },
+    {
+      "epgid": "淘剧场",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/淘剧场.png",
+      "name": "淘剧场,"
+    },
+    {
+      "epgid": "淘娱乐",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/淘娱乐.png",
+      "name": "淘娱乐,"
+    },
+    {
+      "epgid": "淘电影",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/淘电影.png",
+      "name": "淘电影,"
+    },
+    {
+      "epgid": "淮安综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/淮安综合.png",
+      "name": "淮安综合,"
+    },
+    {
       "epgid": "深圳DV生活",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳DV生活.png",
       "name": "深圳DV生活,"
@@ -11118,7 +12458,12 @@
     {
       "epgid": "深圳卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳卫视.png",
-      "name": "深圳卫视,55.深圳卫视-1080P,深圳卫视HD,深圳电视,深圳电视台"
+      "name": "深圳卫视,55.深圳卫视-1080P,深圳卫视4K,深圳卫视HD,深圳电视,深圳电视台"
+    },
+    {
+      "epgid": "深圳卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳卫视4K.png",
+      "name": "深圳卫视4K,"
     },
     {
       "epgid": "深圳国际",
@@ -11153,7 +12498,7 @@
     {
       "epgid": "深圳都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳都市.png",
-      "name": "深圳都市,"
+      "name": "深圳都市,深圳都市频道"
     },
     {
       "epgid": "深圳龙华",
@@ -11164,6 +12509,11 @@
       "epgid": "深圳龙岗",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳龙岗.png",
       "name": "深圳龙岗,"
+    },
+    {
+      "epgid": "淳化综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/淳化综合.png",
+      "name": "淳化综合,"
     },
     {
       "epgid": "清华",
@@ -11179,6 +12529,11 @@
       "epgid": "清流",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/清流.png",
       "name": "清流,"
+    },
+    {
+      "epgid": "清涧综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/清涧综合.png",
+      "name": "清涧综合,"
     },
     {
       "epgid": "清远公共",
@@ -11206,6 +12561,41 @@
       "name": "渠县新闻综合,"
     },
     {
+      "epgid": "温岭新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温岭新闻综合.png",
+      "name": "温岭新闻综合,"
+    },
+    {
+      "epgid": "温岭民生休闲",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温岭民生休闲.png",
+      "name": "温岭民生休闲,"
+    },
+    {
+      "epgid": "温州公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温州公共.png",
+      "name": "温州公共,"
+    },
+    {
+      "epgid": "温州新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温州新闻.png",
+      "name": "温州新闻,"
+    },
+    {
+      "epgid": "温州新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温州新闻综合.png",
+      "name": "温州新闻综合,"
+    },
+    {
+      "epgid": "温州经济",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温州经济.png",
+      "name": "温州经济,"
+    },
+    {
+      "epgid": "温州都市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温州都市.png",
+      "name": "温州都市,"
+    },
+    {
       "epgid": "温江",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/温江.png",
       "name": "温江,"
@@ -11214,6 +12604,16 @@
       "epgid": "渭南",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/渭南.png",
       "name": "渭南,"
+    },
+    {
+      "epgid": "渭南公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/渭南公共.png",
+      "name": "渭南公共,"
+    },
+    {
+      "epgid": "渭南综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/渭南综合.png",
+      "name": "渭南综合,"
     },
     {
       "epgid": "港台电视31",
@@ -11243,12 +12643,12 @@
     {
       "epgid": "湖北公共·新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北公共·新闻.png",
-      "name": "湖北公共·新闻,15.湖北公共·新闻-1080P,湖北公共"
+      "name": "湖北公共·新闻,"
     },
     {
       "epgid": "湖北公共新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北公共新闻.png",
-      "name": "湖北公共新闻,"
+      "name": "湖北公共新闻,湖北公共HD"
     },
     {
       "epgid": "湖北卫视",
@@ -11278,17 +12678,22 @@
     {
       "epgid": "湖北经济",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北经济.png",
-      "name": "湖北经济,12.湖北经济-1080P,湖北经视"
+      "name": "湖北经济,12.湖北经济-1080P"
     },
     {
       "epgid": "湖北经视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北经视.png",
-      "name": "湖北经视,"
+      "name": "湖北经视,湖北经济-1080P,湖北经视HD"
     },
     {
       "epgid": "湖北综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北综合.png",
       "name": "湖北综合,13.湖北综合-1080P"
+    },
+    {
+      "epgid": "湖北陇上",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北陇上.png",
+      "name": "湖北陇上,"
     },
     {
       "epgid": "湖南公共",
@@ -11298,7 +12703,12 @@
     {
       "epgid": "湖南卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南卫视.png",
-      "name": "湖南卫视,42.湖南卫视-1080P,在白吧唧,湖南,湖南卫视,🍋湖南卫视,湖南卫视-1080P,湖南卫视F,湖南卫视HD,湖南卫视高清,湖南电视台,湖南衛視"
+      "name": "湖南卫视,42.湖南卫视-1080P,在白吧唧,湖南,湖南卫视,🍋湖南卫视,湖南卫视-1080P,湖南卫视4K,湖南卫视F,湖南卫视HD,湖南卫视高清,湖南电视台,湖南衛視,湖南超高清"
+    },
+    {
+      "epgid": "湖南卫视4K",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南卫视4K.png",
+      "name": "湖南卫视4K,"
     },
     {
       "epgid": "湖南卫视NAME版",
@@ -11373,7 +12783,7 @@
     {
       "epgid": "湛江公共",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湛江公共.png",
-      "name": "湛江公共,"
+      "name": "湛江公共,GDZJ2"
     },
     {
       "epgid": "湛江新闻综合",
@@ -11386,9 +12796,19 @@
       "name": "湛江综合,"
     },
     {
+      "epgid": "源味中国",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/源味中国.png",
+      "name": "源味中国,"
+    },
+    {
       "epgid": "滚动力ROLLOR",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/滚动力ROLLOR.png",
       "name": "滚动力ROLLOR,"
+    },
+    {
+      "epgid": "漠河综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/漠河综合.png",
+      "name": "漠河综合,"
     },
     {
       "epgid": "漳州",
@@ -11406,6 +12826,11 @@
       "name": "漳州新闻,"
     },
     {
+      "epgid": "漳州综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/漳州综合.png",
+      "name": "漳州综合,"
+    },
+    {
       "epgid": "漳平",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/漳平.png",
       "name": "漳平,"
@@ -11414,6 +12839,306 @@
       "epgid": "漳浦",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/漳浦.png",
       "name": "漳浦,"
+    },
+    {
+      "epgid": "潍坊中医",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊中医.png",
+      "name": "潍坊中医,"
+    },
+    {
+      "epgid": "潍坊临朐",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊临朐.png",
+      "name": "潍坊临朐,"
+    },
+    {
+      "epgid": "潍坊书画",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊书画.png",
+      "name": "潍坊书画,"
+    },
+    {
+      "epgid": "潍坊交警",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊交警.png",
+      "name": "潍坊交警,"
+    },
+    {
+      "epgid": "潍坊人大",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊人大.png",
+      "name": "潍坊人大,"
+    },
+    {
+      "epgid": "潍坊企业家",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊企业家.png",
+      "name": "潍坊企业家,"
+    },
+    {
+      "epgid": "潍坊体育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊体育.png",
+      "name": "潍坊体育,"
+    },
+    {
+      "epgid": "潍坊保税",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊保税.png",
+      "name": "潍坊保税,"
+    },
+    {
+      "epgid": "潍坊健康",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊健康.png",
+      "name": "潍坊健康,"
+    },
+    {
+      "epgid": "潍坊党建",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊党建.png",
+      "name": "潍坊党建,"
+    },
+    {
+      "epgid": "潍坊公安",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊公安.png",
+      "name": "潍坊公安,"
+    },
+    {
+      "epgid": "潍坊公益",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊公益.png",
+      "name": "潍坊公益,"
+    },
+    {
+      "epgid": "潍坊农业",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊农业.png",
+      "name": "潍坊农业,"
+    },
+    {
+      "epgid": "潍坊医美",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊医美.png",
+      "name": "潍坊医美,"
+    },
+    {
+      "epgid": "潍坊坊子",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊坊子.png",
+      "name": "潍坊坊子,"
+    },
+    {
+      "epgid": "潍坊奎文",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊奎文.png",
+      "name": "潍坊奎文,"
+    },
+    {
+      "epgid": "潍坊女企",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊女企.png",
+      "name": "潍坊女企,"
+    },
+    {
+      "epgid": "潍坊妇联",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊妇联.png",
+      "name": "潍坊妇联,"
+    },
+    {
+      "epgid": "潍坊安丘",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊安丘.png",
+      "name": "潍坊安丘,"
+    },
+    {
+      "epgid": "潍坊寒亭",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊寒亭.png",
+      "name": "潍坊寒亭,"
+    },
+    {
+      "epgid": "潍坊寿光",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊寿光.png",
+      "name": "潍坊寿光,"
+    },
+    {
+      "epgid": "潍坊少儿",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊少儿.png",
+      "name": "潍坊少儿,"
+    },
+    {
+      "epgid": "潍坊峡山",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊峡山.png",
+      "name": "潍坊峡山,"
+    },
+    {
+      "epgid": "潍坊市场",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊市场.png",
+      "name": "潍坊市场,"
+    },
+    {
+      "epgid": "潍坊应急",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊应急.png",
+      "name": "潍坊应急,"
+    },
+    {
+      "epgid": "潍坊康养",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊康养.png",
+      "name": "潍坊康养,"
+    },
+    {
+      "epgid": "潍坊房产",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊房产.png",
+      "name": "潍坊房产,"
+    },
+    {
+      "epgid": "潍坊政协",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊政协.png",
+      "name": "潍坊政协,"
+    },
+    {
+      "epgid": "潍坊教体",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊教体.png",
+      "name": "潍坊教体,"
+    },
+    {
+      "epgid": "潍坊教育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊教育.png",
+      "name": "潍坊教育,"
+    },
+    {
+      "epgid": "潍坊文旅",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊文旅.png",
+      "name": "潍坊文旅,"
+    },
+    {
+      "epgid": "潍坊文明",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊文明.png",
+      "name": "潍坊文明,"
+    },
+    {
+      "epgid": "潍坊文艺",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊文艺.png",
+      "name": "潍坊文艺,"
+    },
+    {
+      "epgid": "潍坊新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊新闻.png",
+      "name": "潍坊新闻,"
+    },
+    {
+      "epgid": "潍坊时代",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊时代.png",
+      "name": "潍坊时代,"
+    },
+    {
+      "epgid": "潍坊时尚",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊时尚.png",
+      "name": "潍坊时尚,"
+    },
+    {
+      "epgid": "潍坊昌乐",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊昌乐.png",
+      "name": "潍坊昌乐,"
+    },
+    {
+      "epgid": "潍坊昌邑",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊昌邑.png",
+      "name": "潍坊昌邑,"
+    },
+    {
+      "epgid": "潍坊机关",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊机关.png",
+      "name": "潍坊机关,"
+    },
+    {
+      "epgid": "潍坊检察",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊检察.png",
+      "name": "潍坊检察,"
+    },
+    {
+      "epgid": "潍坊残联",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊残联.png",
+      "name": "潍坊残联,"
+    },
+    {
+      "epgid": "潍坊民生",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊民生.png",
+      "name": "潍坊民生,"
+    },
+    {
+      "epgid": "潍坊汽车",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊汽车.png",
+      "name": "潍坊汽车,"
+    },
+    {
+      "epgid": "潍坊法治",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊法治.png",
+      "name": "潍坊法治,"
+    },
+    {
+      "epgid": "潍坊滨海",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊滨海.png",
+      "name": "潍坊滨海,"
+    },
+    {
+      "epgid": "潍坊潍城",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊潍城.png",
+      "name": "潍坊潍城,"
+    },
+    {
+      "epgid": "潍坊爱家",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊爱家.png",
+      "name": "潍坊爱家,"
+    },
+    {
+      "epgid": "潍坊百姓",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊百姓.png",
+      "name": "潍坊百姓,"
+    },
+    {
+      "epgid": "潍坊直播",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊直播.png",
+      "name": "潍坊直播,"
+    },
+    {
+      "epgid": "潍坊纵横",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊纵横.png",
+      "name": "潍坊纵横,"
+    },
+    {
+      "epgid": "潍坊经济",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊经济.png",
+      "name": "潍坊经济,"
+    },
+    {
+      "epgid": "潍坊艺术",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊艺术.png",
+      "name": "潍坊艺术,"
+    },
+    {
+      "epgid": "潍坊诸城",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊诸城.png",
+      "name": "潍坊诸城,"
+    },
+    {
+      "epgid": "潍坊通讯",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊通讯.png",
+      "name": "潍坊通讯,"
+    },
+    {
+      "epgid": "潍坊都市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊都市.png",
+      "name": "潍坊都市,"
+    },
+    {
+      "epgid": "潍坊金融",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊金融.png",
+      "name": "潍坊金融,"
+    },
+    {
+      "epgid": "潍坊青少",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊青少.png",
+      "name": "潍坊青少,"
+    },
+    {
+      "epgid": "潍坊青州",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊青州.png",
+      "name": "潍坊青州,"
+    },
+    {
+      "epgid": "潍坊高密",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊高密.png",
+      "name": "潍坊高密,"
+    },
+    {
+      "epgid": "潍坊高新",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潍坊高新.png",
+      "name": "潍坊高新,"
     },
     {
       "epgid": "潘多拉粉红",
@@ -11439,6 +13164,16 @@
       "epgid": "潮州综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潮州综合.png",
       "name": "潮州综合,"
+    },
+    {
+      "epgid": "潼关综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/潼关综合.png",
+      "name": "潼关综合,"
+    },
+    {
+      "epgid": "澄城综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/澄城综合.png",
+      "name": "澄城综合,"
     },
     {
       "epgid": "澜湄国际",
@@ -11531,6 +13266,11 @@
       "name": "热播电影,"
     },
     {
+      "epgid": "熊出没",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/熊出没.png",
+      "name": "熊出没,"
+    },
+    {
       "epgid": "熊猫",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/熊猫.png",
       "name": "熊猫,"
@@ -11596,6 +13336,21 @@
       "name": "爱看导视,"
     },
     {
+      "epgid": "版纳1套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/版纳1套.png",
+      "name": "版纳1套,"
+    },
+    {
+      "epgid": "版纳2套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/版纳2套.png",
+      "name": "版纳2套,"
+    },
+    {
+      "epgid": "牡丹江综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/牡丹江综合.png",
+      "name": "牡丹江综合,"
+    },
+    {
       "epgid": "狼谷育乐",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/狼谷育乐.png",
       "name": "狼谷育乐,"
@@ -11604,6 +13359,16 @@
       "epgid": "猪哥亮歌厅秀",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/猪哥亮歌厅秀.png",
       "name": "猪哥亮歌厅秀,"
+    },
+    {
+      "epgid": "玉环新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/玉环新闻综合.png",
+      "name": "玉环新闻综合,"
+    },
+    {
+      "epgid": "王益综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/王益综合.png",
+      "name": "王益综合,"
     },
     {
       "epgid": "环宇电影",
@@ -11671,9 +13436,24 @@
       "name": "珠海综合,"
     },
     {
+      "epgid": "珲春综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/珲春综合.png",
+      "name": "珲春综合,"
+    },
+    {
+      "epgid": "瑞安新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/瑞安新闻综合.png",
+      "name": "瑞安新闻综合,"
+    },
+    {
       "epgid": "瓮安综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/瓮安综合.png",
       "name": "瓮安综合,"
+    },
+    {
+      "epgid": "甘泉综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/甘泉综合.png",
+      "name": "甘泉综合,"
     },
     {
       "epgid": "甘肃公共",
@@ -11728,7 +13508,7 @@
     {
       "epgid": "生活时尚",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/生活时尚.png",
-      "name": "生活时尚,133TV5MONDESTYLE,SITV-9生活时尚,SITV生活时尚,上海生活时尚"
+      "name": "生活时尚,133TV5MONDESTYLE,SITV-9生活时尚,SITV生活时尚,上海生活时尚,生活时尚HD"
     },
     {
       "epgid": "电子体育",
@@ -11761,14 +13541,29 @@
       "name": "电竞天堂,"
     },
     {
+      "epgid": "电视剧",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/电视剧.png",
+      "name": "电视剧,"
+    },
+    {
       "epgid": "电视指南",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/电视指南.png",
       "name": "电视指南,CCTV电视指南,CCTV-电视指南"
     },
     {
+      "epgid": "留坝综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/留坝综合.png",
+      "name": "留坝综合,"
+    },
+    {
       "epgid": "留学世界",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/留学世界.png",
       "name": "留学世界,"
+    },
+    {
+      "epgid": "略阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/略阳综合.png",
+      "name": "略阳综合,"
     },
     {
       "epgid": "番薯电视",
@@ -11781,6 +13576,21 @@
       "name": "白云综合,"
     },
     {
+      "epgid": "白山公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/白山公共.png",
+      "name": "白山公共,"
+    },
+    {
+      "epgid": "白水综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/白水综合.png",
+      "name": "白水综合,"
+    },
+    {
+      "epgid": "白河综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/白河综合.png",
+      "name": "白河综合,"
+    },
+    {
       "epgid": "百事通",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/百事通.png",
       "name": "百事通,"
@@ -11789,6 +13599,11 @@
       "epgid": "百姓健康",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/百姓健康.png",
       "name": "百姓健康,CHTV百姓健康"
+    },
+    {
+      "epgid": "百姓生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/百姓生活.png",
+      "name": "百姓生活,"
     },
     {
       "epgid": "百姓调解",
@@ -11836,6 +13651,31 @@
       "name": "百视通谍战剧场,"
     },
     {
+      "epgid": "盐城一套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/盐城一套.png",
+      "name": "盐城一套,"
+    },
+    {
+      "epgid": "盐城二套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/盐城二套.png",
+      "name": "盐城二套,"
+    },
+    {
+      "epgid": "盐城民生",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/盐城民生.png",
+      "name": "盐城民生,"
+    },
+    {
+      "epgid": "盐城综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/盐城综合.png",
+      "name": "盐城综合,"
+    },
+    {
+      "epgid": "盐都综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/盐都综合.png",
+      "name": "盐都综合,"
+    },
+    {
       "epgid": "盗墓电影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/盗墓电影.png",
       "name": "盗墓电影,"
@@ -11851,9 +13691,19 @@
       "name": "盘锦,"
     },
     {
+      "epgid": "相声有新人",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/相声有新人.png",
+      "name": "相声有新人,"
+    },
+    {
       "epgid": "眉县",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/眉县.png",
       "name": "眉县,"
+    },
+    {
+      "epgid": "眉县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/眉县综合.png",
+      "name": "眉县综合,"
     },
     {
       "epgid": "真4K",
@@ -11886,6 +13736,31 @@
       "name": "睛彩青少,"
     },
     {
+      "epgid": "睢宁三农",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睢宁三农.png",
+      "name": "睢宁三农,"
+    },
+    {
+      "epgid": "睢宁生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睢宁生活.png",
+      "name": "睢宁生活,"
+    },
+    {
+      "epgid": "睢宁综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睢宁综合.png",
+      "name": "睢宁综合,"
+    },
+    {
+      "epgid": "睢宁资讯",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/睢宁资讯.png",
+      "name": "睢宁资讯,"
+    },
+    {
+      "epgid": "知否知否",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/知否知否.png",
+      "name": "知否知否,"
+    },
+    {
       "epgid": "知识",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/知识.png",
       "name": "知识,"
@@ -11906,6 +13781,16 @@
       "name": "石家庄生活,"
     },
     {
+      "epgid": "石家庄都市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/石家庄都市.png",
+      "name": "石家庄都市,"
+    },
+    {
+      "epgid": "石家庄音乐",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/石家庄音乐.png",
+      "name": "石家庄音乐,"
+    },
+    {
       "epgid": "石油",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/石油.png",
       "name": "石油,"
@@ -11916,9 +13801,34 @@
       "name": "石泉,"
     },
     {
+      "epgid": "石泉综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/石泉综合.png",
+      "name": "石泉综合,"
+    },
+    {
       "epgid": "石狮",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/石狮.png",
       "name": "石狮,"
+    },
+    {
+      "epgid": "磐安文化生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/磐安文化生活.png",
+      "name": "磐安文化生活,"
+    },
+    {
+      "epgid": "磐安新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/磐安新闻综合.png",
+      "name": "磐安新闻综合,"
+    },
+    {
+      "epgid": "礼泉影视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/礼泉影视.png",
+      "name": "礼泉影视,"
+    },
+    {
+      "epgid": "礼泉综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/礼泉综合.png",
+      "name": "礼泉综合,"
     },
     {
       "epgid": "神州新闻",
@@ -11929,6 +13839,11 @@
       "epgid": "神木",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/神木.png",
       "name": "神木,"
+    },
+    {
+      "epgid": "神木综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/神木综合.png",
+      "name": "神木综合,"
     },
     {
       "epgid": "福州",
@@ -11994,6 +13909,11 @@
       "epgid": "福建文体",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/福建文体.png",
       "name": "福建文体,福建文体频道"
+    },
+    {
+      "epgid": "福建文旅",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/福建文旅.png",
+      "name": "福建文旅,"
     },
     {
       "epgid": "福建新闻",
@@ -12071,6 +13991,11 @@
       "name": "篮球,吉林篮球"
     },
     {
+      "epgid": "米脂综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/米脂综合.png",
+      "name": "米脂综合,"
+    },
+    {
       "epgid": "粤语片",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/粤语片.png",
       "name": "粤语片,"
@@ -12086,9 +14011,14 @@
       "name": "精品导视,"
     },
     {
+      "epgid": "精品萌宠",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/精品萌宠.png",
+      "name": "精品萌宠,"
+    },
+    {
       "epgid": "精彩影视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/精彩影视.png",
-      "name": "精彩影视,精彩影视高清"
+      "name": "精彩影视,精彩影视HD,精彩影视高清"
     },
     {
       "epgid": "精彩电视剧",
@@ -12109,6 +14039,16 @@
       "epgid": "紫阳",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/紫阳.png",
       "name": "紫阳,"
+    },
+    {
+      "epgid": "紫阳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/紫阳综合.png",
+      "name": "紫阳综合,"
+    },
+    {
+      "epgid": "红塔区电视台",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/红塔区电视台.png",
+      "name": "红塔区电视台,"
     },
     {
       "epgid": "纪实人文",
@@ -12171,6 +14111,16 @@
       "name": "纯享4K,4KUHD,4K央视,纯享4K1,纯享4K2,纯享4KUHD,纯享超清,纯享频道"
     },
     {
+      "epgid": "绍兴公共频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/绍兴公共频道.png",
+      "name": "绍兴公共频道,"
+    },
+    {
+      "epgid": "绍兴文化影视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/绍兴文化影视.png",
+      "name": "绍兴文化影视,"
+    },
+    {
       "epgid": "绍兴新闻综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/绍兴新闻综合.png",
       "name": "绍兴新闻综合,"
@@ -12201,6 +14151,11 @@
       "name": "经典电影,"
     },
     {
+      "epgid": "绥德综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/绥德综合.png",
+      "name": "绥德综合,"
+    },
+    {
       "epgid": "维语影视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/维语影视.png",
       "name": "维语影视,"
@@ -12214,6 +14169,16 @@
       "epgid": "维语经济生活",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/维语经济生活.png",
       "name": "维语经济生活,"
+    },
+    {
+      "epgid": "综艺",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/综艺.png",
+      "name": "综艺,"
+    },
+    {
+      "epgid": "缙云新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/缙云新闻综合.png",
+      "name": "缙云新闻综合,"
     },
     {
       "epgid": "网络棋牌",
@@ -12256,6 +14221,11 @@
       "name": "美好电视,"
     },
     {
+      "epgid": "美食",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/美食.png",
+      "name": "美食,"
+    },
+    {
       "epgid": "美食天府",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/美食天府.png",
       "name": "美食天府,"
@@ -12269,6 +14239,11 @@
       "epgid": "翡翠",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/翡翠.png",
       "name": "翡翠,"
+    },
+    {
+      "epgid": "耀州综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/耀州综合.png",
+      "name": "耀州综合,"
     },
     {
       "epgid": "耀才财经",
@@ -12304,6 +14279,11 @@
       "epgid": "肇庆综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/肇庆综合.png",
       "name": "肇庆综合,"
+    },
+    {
+      "epgid": "舒兰新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/舒兰新闻.png",
+      "name": "舒兰新闻,"
     },
     {
       "epgid": "船山综合",
@@ -12376,6 +14356,11 @@
       "name": "艾尔达综合,"
     },
     {
+      "epgid": "芒果TV",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/芒果TV.png",
+      "name": "芒果TV,"
+    },
+    {
       "epgid": "芒果TV独播",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/芒果TV独播.png",
       "name": "芒果TV独播,"
@@ -12404,6 +14389,11 @@
       "epgid": "花系列经典剧场",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/花系列经典剧场.png",
       "name": "花系列经典剧场,"
+    },
+    {
+      "epgid": "苍南新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/苍南新闻综合.png",
+      "name": "苍南新闻综合,"
     },
     {
       "epgid": "苏州4K",
@@ -12446,9 +14436,24 @@
       "name": "茶频道,"
     },
     {
+      "epgid": "荆门教育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/荆门教育.png",
+      "name": "荆门教育,"
+    },
+    {
+      "epgid": "荆门新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/荆门新闻.png",
+      "name": "荆门新闻,"
+    },
+    {
       "epgid": "莆田",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/莆田.png",
       "name": "莆田,"
+    },
+    {
+      "epgid": "莆田一套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/莆田一套.png",
+      "name": "莆田一套,"
     },
     {
       "epgid": "莆田新闻",
@@ -12456,9 +14461,19 @@
       "name": "莆田新闻,"
     },
     {
+      "epgid": "莆田综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/莆田综合.png",
+      "name": "莆田综合,"
+    },
+    {
       "epgid": "莲花卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/莲花卫视.png",
       "name": "莲花卫视,澳門蓮花,澳门莲花,莲华卫视"
+    },
+    {
+      "epgid": "萌宠TV",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/萌宠TV.png",
+      "name": "萌宠TV,北京萌宠TV"
     },
     {
       "epgid": "萍乡",
@@ -12481,9 +14496,29 @@
       "name": "营口新闻综合,"
     },
     {
+      "epgid": "营山综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/营山综合.png",
+      "name": "营山综合,"
+    },
+    {
+      "epgid": "萧山新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/萧山新闻综合.png",
+      "name": "萧山新闻综合,"
+    },
+    {
       "epgid": "葫芦岛",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/葫芦岛.png",
       "name": "葫芦岛,"
+    },
+    {
+      "epgid": "蒲城综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/蒲城综合.png",
+      "name": "蒲城综合,"
+    },
+    {
+      "epgid": "蓝田综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/蓝田综合.png",
+      "name": "蓝田综合,"
     },
     {
       "epgid": "蓬溪新闻综合",
@@ -12511,9 +14546,29 @@
       "name": "衢州新闻综合,"
     },
     {
+      "epgid": "衢江新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/衢江新闻综合.png",
+      "name": "衢江新闻综合,"
+    },
+    {
       "epgid": "西乡",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西乡.png",
       "name": "西乡,"
+    },
+    {
+      "epgid": "西乡综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西乡综合.png",
+      "name": "西乡综合,"
+    },
+    {
+      "epgid": "西双版纳公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西双版纳公共.png",
+      "name": "西双版纳公共,"
+    },
+    {
+      "epgid": "西双版纳综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西双版纳综合.png",
+      "name": "西双版纳综合,"
     },
     {
       "epgid": "西宁",
@@ -12551,9 +14606,19 @@
       "name": "西安乐家购物,"
     },
     {
+      "epgid": "西安商务",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安商务.png",
+      "name": "西安商务,"
+    },
+    {
       "epgid": "西安商务资讯",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安商务资讯.png",
       "name": "西安商务资讯,"
+    },
+    {
+      "epgid": "西安商务资迅",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安商务资迅.png",
+      "name": "西安商务资迅,西安三台,西安商务,西安商务资讯"
     },
     {
       "epgid": "西安影视",
@@ -12561,9 +14626,19 @@
       "name": "西安影视,西安四台"
     },
     {
+      "epgid": "西安戏剧",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安戏剧.png",
+      "name": "西安戏剧,"
+    },
+    {
       "epgid": "西安教育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安教育.png",
       "name": "西安教育,"
+    },
+    {
+      "epgid": "西安新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安新闻.png",
+      "name": "西安新闻,"
     },
     {
       "epgid": "西安新闻综合",
@@ -12574,6 +14649,11 @@
       "epgid": "西安移动电视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安移动电视.png",
       "name": "西安移动电视,"
+    },
+    {
+      "epgid": "西安综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西安综合.png",
+      "name": "西安综合,"
     },
     {
       "epgid": "西安都市",
@@ -12604,6 +14684,11 @@
       "epgid": "西藏藏语卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/西藏藏语卫视.png",
       "name": "西藏藏语卫视,"
+    },
+    {
+      "epgid": "视听海南",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/视听海南.png",
+      "name": "视听海南,"
     },
     {
       "epgid": "视纳华仁纪实",
@@ -12639,6 +14724,21 @@
       "epgid": "诚心电视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/诚心电视.png",
       "name": "诚心电视,"
+    },
+    {
+      "epgid": "诸暨新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/诸暨新闻综合.png",
+      "name": "诸暨新闻综合,"
+    },
+    {
+      "epgid": "读诗",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/读诗.png",
+      "name": "读诗,"
+    },
+    {
+      "epgid": "象山新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/象山新闻综合.png",
+      "name": "象山新闻综合,"
     },
     {
       "epgid": "财富",
@@ -12693,7 +14793,12 @@
     {
       "epgid": "贵州大众生活",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵州大众生活.png",
-      "name": "贵州大众生活,贵州-4,贵州-4大众生活,贵州-4生活,贵州-5乡村,贵州卫视-3,贵州卫视-4,贵州生活,贵州生活高清"
+      "name": "贵州大众生活,贵州-4,贵州-4大众生活,贵州-4大众生活频道,贵州-4生活,贵州-5乡村,贵州卫视-3,贵州卫视-4,贵州生活,贵州生活高清"
+    },
+    {
+      "epgid": "贵州影视文艺",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵州影视文艺.png",
+      "name": "贵州影视文艺,贵州-3,贵州-3影视,贵州-3影视文艺,贵州-3影视文艺频道,贵州影视文艺频道"
     },
     {
       "epgid": "贵州文艺",
@@ -12706,9 +14811,19 @@
       "name": "贵州旅游,"
     },
     {
+      "epgid": "贵州生态乡村",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵州生态乡村.png",
+      "name": "贵州生态乡村,"
+    },
+    {
       "epgid": "贵州科教健康",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵州科教健康.png",
-      "name": "贵州科教健康,贵州-6,贵州-6科教,贵州-6科教健康,贵州卫视-6"
+      "name": "贵州科教健康,贵州-6,贵州-6科教,贵州-6科教健康,贵州-6科教健康频道,贵州卫视-6"
+    },
+    {
+      "epgid": "贵州移动",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵州移动.png",
+      "name": "贵州移动,"
     },
     {
       "epgid": "贵州移动电视",
@@ -12721,9 +14836,44 @@
       "name": "贵州经济,"
     },
     {
+      "epgid": "贵广新媒体",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵广新媒体.png",
+      "name": "贵广新媒体,"
+    },
+    {
       "epgid": "贵阳",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵阳.png",
       "name": "贵阳,"
+    },
+    {
+      "epgid": "贵阳新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵阳新闻综合.png",
+      "name": "贵阳新闻综合,"
+    },
+    {
+      "epgid": "贵阳法制",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵阳法制.png",
+      "name": "贵阳法制,"
+    },
+    {
+      "epgid": "贵阳经济生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贵阳经济生活.png",
+      "name": "贵阳经济生活,"
+    },
+    {
+      "epgid": "贾汪新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贾汪新闻.png",
+      "name": "贾汪新闻,"
+    },
+    {
+      "epgid": "贾汪旅游",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/贾汪旅游.png",
+      "name": "贾汪旅游,"
+    },
+    {
+      "epgid": "赣州一套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/赣州一套.png",
+      "name": "赣州一套,"
     },
     {
       "epgid": "赣州公共",
@@ -12739,6 +14889,11 @@
       "epgid": "赣州新闻综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/赣州新闻综合.png",
       "name": "赣州新闻综合,"
+    },
+    {
+      "epgid": "赣榆综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/赣榆综合.png",
+      "name": "赣榆综合,"
     },
     {
       "epgid": "赤峰",
@@ -12771,6 +14926,11 @@
       "name": "足球,"
     },
     {
+      "epgid": "跨年",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/跨年.png",
+      "name": "跨年,"
+    },
+    {
       "epgid": "车迷",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/车迷.png",
       "name": "车迷,车迷频道"
@@ -12788,7 +14948,7 @@
     {
       "epgid": "辽宁体育",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/辽宁体育.png",
-      "name": "辽宁体育,"
+      "name": "辽宁体育,辽宁体育休闲"
     },
     {
       "epgid": "辽宁公共",
@@ -12803,7 +14963,7 @@
     {
       "epgid": "辽宁卫视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/辽宁卫视.png",
-      "name": "辽宁卫视,43.辽宁卫视-1080P,辽宁卫视F,辽宁卫视HD,辽宁卫视高清,辽宁电视台"
+      "name": "辽宁卫视,43.辽宁卫视-1080P,辽宁,辽宁卫视F,辽宁卫视HD,辽宁卫视高清,辽宁电视台"
     },
     {
       "epgid": "辽宁影视",
@@ -12861,6 +15021,21 @@
       "name": "运通财经,"
     },
     {
+      "epgid": "这就是贵州",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/这就是贵州.png",
+      "name": "这就是贵州,"
+    },
+    {
+      "epgid": "连云港新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/连云港新闻综合.png",
+      "name": "连云港新闻综合,"
+    },
+    {
+      "epgid": "连云港综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/连云港综合.png",
+      "name": "连云港综合,"
+    },
+    {
       "epgid": "连城",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/连城.png",
       "name": "连城,"
@@ -12886,6 +15061,26 @@
       "name": "迪士尼XD,"
     },
     {
+      "epgid": "迪庆新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/迪庆新闻综合.png",
+      "name": "迪庆新闻综合,"
+    },
+    {
+      "epgid": "迪庆藏语",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/迪庆藏语.png",
+      "name": "迪庆藏语,"
+    },
+    {
+      "epgid": "通化综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/通化综合.png",
+      "name": "通化综合,"
+    },
+    {
+      "epgid": "通榆综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/通榆综合.png",
+      "name": "通榆综合,"
+    },
+    {
       "epgid": "通江新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/通江新闻.png",
       "name": "通江新闻,"
@@ -12909,6 +15104,31 @@
       "epgid": "通辽蒙语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/通辽蒙语.png",
       "name": "通辽蒙语,"
+    },
+    {
+      "epgid": "遂昌综合频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/遂昌综合频道.png",
+      "name": "遂昌综合频道,"
+    },
+    {
+      "epgid": "遵义公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/遵义公共.png",
+      "name": "遵义公共,"
+    },
+    {
+      "epgid": "遵义综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/遵义综合.png",
+      "name": "遵义综合,"
+    },
+    {
+      "epgid": "遵义都市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/遵义都市.png",
+      "name": "遵义都市,"
+    },
+    {
+      "epgid": "邳州综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/邳州综合.png",
+      "name": "邳州综合,"
     },
     {
       "epgid": "邵武",
@@ -12938,7 +15158,7 @@
     {
       "epgid": "都市剧场",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/都市剧场.png",
-      "name": "都市剧场,CITY都市剧场,SITV都市剧场,SITV都市剧场高清,都市剧场F"
+      "name": "都市剧场,CITY都市剧场,SITV都市剧场,SITV都市剧场高清,都市剧场F,都市剧场HD"
     },
     {
       "epgid": "鄂尔多斯",
@@ -12959,6 +15179,11 @@
       "epgid": "鄂尔多斯蒙语",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/鄂尔多斯蒙语.png",
       "name": "鄂尔多斯蒙语,"
+    },
+    {
+      "epgid": "鄠邑综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/鄠邑综合.png",
+      "name": "鄠邑综合,"
     },
     {
       "epgid": "采昌影剧",
@@ -13056,14 +15281,29 @@
       "name": "金华公共,"
     },
     {
+      "epgid": "金湖综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金湖综合.png",
+      "name": "金湖综合,"
+    },
+    {
       "epgid": "金砖",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金砖.png",
       "name": "金砖,"
     },
     {
+      "epgid": "金砖中文",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金砖中文.png",
+      "name": "金砖中文,"
+    },
+    {
       "epgid": "金砖电视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金砖电视.png",
       "name": "金砖电视,"
+    },
+    {
+      "epgid": "金砖英文",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金砖英文.png",
+      "name": "金砖英文,"
     },
     {
       "epgid": "金色",
@@ -13086,6 +15326,11 @@
       "name": "金鹰纪实,湖南金鹰纪实,金鹰纪实F,金鹰纪实卫视(高清),金鹰纪实 高清"
     },
     {
+      "epgid": "钱塘江",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/钱塘江.png",
+      "name": "钱塘江,"
+    },
+    {
       "epgid": "钱江都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/钱江都市.png",
       "name": "钱江都市,"
@@ -13096,9 +15341,44 @@
       "name": "铁岭,"
     },
     {
+      "epgid": "铁路电视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铁路电视.png",
+      "name": "铁路电视,"
+    },
+    {
+      "epgid": "铜仁城市生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铜仁城市生活.png",
+      "name": "铜仁城市生活,"
+    },
+    {
+      "epgid": "铜仁新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铜仁新闻综合.png",
+      "name": "铜仁新闻综合,"
+    },
+    {
+      "epgid": "铜山一套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铜山一套.png",
+      "name": "铜山一套,"
+    },
+    {
+      "epgid": "铜山三套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铜山三套.png",
+      "name": "铜山三套,"
+    },
+    {
       "epgid": "铜川",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铜川.png",
       "name": "铜川,"
+    },
+    {
+      "epgid": "铜川公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铜川公共.png",
+      "name": "铜川公共,"
+    },
+    {
+      "epgid": "铜川综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/铜川综合.png",
+      "name": "铜川综合,"
     },
     {
       "epgid": "银川",
@@ -13131,6 +15411,51 @@
       "name": "镇坪,"
     },
     {
+      "epgid": "镇坪综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇坪综合.png",
+      "name": "镇坪综合,"
+    },
+    {
+      "epgid": "镇安综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇安综合.png",
+      "name": "镇安综合,"
+    },
+    {
+      "epgid": "镇巴综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇巴综合.png",
+      "name": "镇巴综合,"
+    },
+    {
+      "epgid": "镇江公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇江公共.png",
+      "name": "镇江公共,"
+    },
+    {
+      "epgid": "镇江新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇江新闻.png",
+      "name": "镇江新闻,"
+    },
+    {
+      "epgid": "镇江社会民生",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇江社会民生.png",
+      "name": "镇江社会民生,"
+    },
+    {
+      "epgid": "镇江综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇江综合.png",
+      "name": "镇江综合,"
+    },
+    {
+      "epgid": "镇江财经生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇江财经生活.png",
+      "name": "镇江财经生活,"
+    },
+    {
+      "epgid": "镇赉综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镇赉综合.png",
+      "name": "镇赉综合,"
+    },
+    {
       "epgid": "镜电视新闻",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/镜电视新闻.png",
       "name": "镜电视新闻,"
@@ -13146,6 +15471,11 @@
       "name": "长安,"
     },
     {
+      "epgid": "长安综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/长安综合.png",
+      "name": "长安综合,"
+    },
+    {
       "epgid": "长影",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/长影.png",
       "name": "长影,"
@@ -13154,6 +15484,11 @@
       "epgid": "长春",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/长春.png",
       "name": "长春,"
+    },
+    {
+      "epgid": "长武综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/长武综合.png",
+      "name": "长武综合,"
     },
     {
       "epgid": "长汀",
@@ -13216,14 +15551,49 @@
       "name": "陇县,"
     },
     {
+      "epgid": "陇县综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陇县综合.png",
+      "name": "陇县综合,"
+    },
+    {
       "epgid": "陈仓",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陈仓.png",
       "name": "陈仓,"
     },
     {
+      "epgid": "陈仓综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陈仓综合.png",
+      "name": "陈仓综合,"
+    },
+    {
+      "epgid": "陕西一套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西一套.png",
+      "name": "陕西一套,陕西新闻,陕西新闻资讯,陕西新闻高清"
+    },
+    {
+      "epgid": "陕西七套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西七套.png",
+      "name": "陕西七套,陕西休闲体育,陕西体育,陕西体育休闲,陕西体育频道"
+    },
+    {
       "epgid": "陕西乐家购物",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西乐家购物.png",
       "name": "陕西乐家购物,"
+    },
+    {
+      "epgid": "陕西二套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西二套.png",
+      "name": "陕西二套,陕西都市,陕西都市青春,陕西都市高清"
+    },
+    {
+      "epgid": "陕西五套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西五套.png",
+      "name": "陕西五套,陕西公共"
+    },
+    {
+      "epgid": "陕西体育",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西体育.png",
+      "name": "陕西体育,"
     },
     {
       "epgid": "陕西体育休闲",
@@ -13236,9 +15606,19 @@
       "name": "陕西公共,"
     },
     {
+      "epgid": "陕西六套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西六套.png",
+      "name": "陕西六套,"
+    },
+    {
       "epgid": "陕西农林",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西农林.png",
       "name": "陕西农林,"
+    },
+    {
+      "epgid": "陕西农林卫视",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西农林卫视.png",
+      "name": "陕西农林卫视,农林卫视,陕西农林"
     },
     {
       "epgid": "陕西卫视",
@@ -13246,9 +15626,19 @@
       "name": "陕西卫视,56.陕西卫视-576P,陕西卫视标清,陕西电视台"
     },
     {
+      "epgid": "陕西四套",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西四套.png",
+      "name": "陕西四套,陕西影视"
+    },
+    {
       "epgid": "陕西影视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西影视.png",
       "name": "陕西影视,"
+    },
+    {
+      "epgid": "陕西新闻",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西新闻.png",
+      "name": "陕西新闻,"
     },
     {
       "epgid": "陕西新闻资讯",
@@ -13266,6 +15656,16 @@
       "name": "陕西西部电影,"
     },
     {
+      "epgid": "陕西购物",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西购物.png",
+      "name": "陕西购物,"
+    },
+    {
+      "epgid": "陕西都市",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西都市.png",
+      "name": "陕西都市,"
+    },
+    {
       "epgid": "陕西都市青春",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西都市青春.png",
       "name": "陕西都市青春,"
@@ -13279,6 +15679,11 @@
       "epgid": "集美",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/集美.png",
       "name": "集美,"
+    },
+    {
+      "epgid": "雷山综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/雷山综合.png",
+      "name": "雷山综合,"
     },
     {
       "epgid": "霞浦",
@@ -13329,6 +15734,11 @@
       "epgid": "青海都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/青海都市.png",
       "name": "青海都市,"
+    },
+    {
+      "epgid": "青田电视台",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/青田电视台.png",
+      "name": "青田电视台,"
     },
     {
       "epgid": "靓妆",
@@ -13396,6 +15806,11 @@
       "name": "靖天资讯,"
     },
     {
+      "epgid": "靖宇综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖宇综合.png",
+      "name": "靖宇综合,"
+    },
+    {
       "epgid": "靖洋卡通",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖洋卡通.png",
       "name": "靖洋卡通,"
@@ -13409,6 +15824,11 @@
       "epgid": "靖洋戏剧",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖洋戏剧.png",
       "name": "靖洋戏剧,"
+    },
+    {
+      "epgid": "靖边综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖边综合.png",
+      "name": "靖边综合,"
     },
     {
       "epgid": "非凡商业",
@@ -13444,6 +15864,11 @@
       "epgid": "韩城",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/韩城.png",
       "name": "韩城,"
+    },
+    {
+      "epgid": "韩城综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/韩城综合.png",
+      "name": "韩城综合,"
     },
     {
       "epgid": "韶关公共",
@@ -13501,6 +15926,11 @@
       "name": "饶平,"
     },
     {
+      "epgid": "香格里拉台",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/香格里拉台.png",
+      "name": "香格里拉台,"
+    },
+    {
       "epgid": "香港603",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/香港603.png",
       "name": "香港603,有线603,香港有线603"
@@ -13548,7 +15978,7 @@
     {
       "epgid": "高尔夫网球",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/高尔夫网球.png",
-      "name": "高尔夫网球,CCTV-央视高网F,CCTV-央视高网IPV6,CCTV高尔夫网球,CCTV-高尔夫网球,CCTV-高尔夫•网球,CCTV高尔夫.网球,CCTV高尔夫·网球,CCTV高尔夫•网球,CCTV高网,中数高尔夫网球,央视高尔夫网球,央视高网,高尔夫.网球,高网,高网频道,高网高清"
+      "name": "高尔夫网球,CCTV-央视高网F,CCTV-央视高网IPV6,CCTV高尔夫网球,CCTV-高尔夫网球,CCTV-高尔夫·网球,CCTV-高尔夫•网球,CCTV高尔夫.网球,CCTV高尔夫·网球,CCTV高尔夫•网球,CCTV高网,中数高尔夫网球,央视高尔夫网球,央视高网,高尔夫.网球,高网,高网频道,高网高清"
     },
     {
       "epgid": "高清剧场",
@@ -13564,6 +15994,11 @@
       "epgid": "高清大众影视",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/高清大众影视.png",
       "name": "高清大众影视,"
+    },
+    {
+      "epgid": "高清大片",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/高清大片.png",
+      "name": "高清大片,"
     },
     {
       "epgid": "高清家庭剧场",
@@ -13601,9 +16036,19 @@
       "name": "高点育乐,"
     },
     {
+      "epgid": "高陵综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/高陵综合.png",
+      "name": "高陵综合,"
+    },
+    {
       "epgid": "魅力时尚",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/魅力时尚.png",
       "name": "魅力时尚,"
+    },
+    {
+      "epgid": "魅力潇湘",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/魅力潇湘.png",
+      "name": "魅力潇湘,"
     },
     {
       "epgid": "魅力足球",
@@ -13616,14 +16061,34 @@
       "name": "魅力音乐,"
     },
     {
+      "epgid": "鸡西生活",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/鸡西生活.png",
+      "name": "鸡西生活,"
+    },
+    {
+      "epgid": "鸡西综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/鸡西综合.png",
+      "name": "鸡西综合,"
+    },
+    {
       "epgid": "鹤山",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/鹤山.png",
       "name": "鹤山,"
     },
     {
+      "epgid": "鹤岗综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/鹤岗综合.png",
+      "name": "鹤岗综合,"
+    },
+    {
       "epgid": "麟游",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/麟游.png",
       "name": "麟游,"
+    },
+    {
+      "epgid": "麟游综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/麟游综合.png",
+      "name": "麟游综合,"
     },
     {
       "epgid": "黄河卫视",
@@ -13646,6 +16111,16 @@
       "name": "黄陵,"
     },
     {
+      "epgid": "黄陵综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黄陵综合.png",
+      "name": "黄陵综合,"
+    },
+    {
+      "epgid": "黄龙综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黄龙综合.png",
+      "name": "黄龙综合,"
+    },
+    {
       "epgid": "黎平综合",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黎平综合.png",
       "name": "黎平综合,"
@@ -13666,9 +16141,19 @@
       "name": "黑莓电竞,"
     },
     {
+      "epgid": "黑龙江公共农业",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黑龙江公共农业.png",
+      "name": "黑龙江公共农业,黑龙江农业科教"
+    },
+    {
       "epgid": "黑龙江公共农村",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黑龙江公共农村.png",
       "name": "黑龙江公共农村,"
+    },
+    {
+      "epgid": "黑龙江农业科教",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黑龙江农业科教.png",
+      "name": "黑龙江农业科教,黑龙江公共,黑龙江农业·科教"
     },
     {
       "epgid": "黑龙江卫视",
@@ -13699,6 +16184,51 @@
       "epgid": "黑龙江都市",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黑龙江都市.png",
       "name": "黑龙江都市,"
+    },
+    {
+      "epgid": "黔东南综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黔东南综合.png",
+      "name": "黔东南综合,"
+    },
+    {
+      "epgid": "黔南公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黔南公共.png",
+      "name": "黔南公共,"
+    },
+    {
+      "epgid": "黔南新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黔南新闻综合.png",
+      "name": "黔南新闻综合,"
+    },
+    {
+      "epgid": "黔西南公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黔西南公共.png",
+      "name": "黔西南公共,"
+    },
+    {
+      "epgid": "黔西南综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黔西南综合.png",
+      "name": "黔西南综合,"
+    },
+    {
+      "epgid": "黔西综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/黔西综合.png",
+      "name": "黔西综合,"
+    },
+    {
+      "epgid": "齐齐哈尔经济",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/齐齐哈尔经济.png",
+      "name": "齐齐哈尔经济,"
+    },
+    {
+      "epgid": "齐齐哈尔综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/齐齐哈尔综合.png",
+      "name": "齐齐哈尔综合,"
+    },
+    {
+      "epgid": "龙井综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙井综合.png",
+      "name": "龙井综合,"
     },
     {
       "epgid": "龙华偶像",
@@ -13751,6 +16281,21 @@
       "name": "龙岩,"
     },
     {
+      "epgid": "龙岩公共",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙岩公共.png",
+      "name": "龙岩公共,"
+    },
+    {
+      "epgid": "龙岩综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙岩综合.png",
+      "name": "龙岩综合,"
+    },
+    {
+      "epgid": "龙泉新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙泉新闻综合.png",
+      "name": "龙泉新闻综合,"
+    },
+    {
       "epgid": "龙海",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙海.png",
       "name": "龙海,"
@@ -13759,6 +16304,21 @@
       "epgid": "龙港",
       "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙港.png",
       "name": "龙港,"
+    },
+    {
+      "epgid": "龙港综合频道",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙港综合频道.png",
+      "name": "龙港综合频道,"
+    },
+    {
+      "epgid": "龙游新闻综合",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙游新闻综合.png",
+      "name": "龙游新闻综合,"
+    },
+    {
+      "epgid": "龙游生活娱乐",
+      "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙游生活娱乐.png",
+      "name": "龙游生活娱乐,"
     },
     {
       "epgid": "龙祥时代",
